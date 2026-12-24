@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "0462369e828d",
+      "type": "article",
+      "subtype": "custom",
+      "title": "We Need Uncertain Heroes",
+      "url": "https://www.christianitytoday.com/2026/12/we-need-uncertain-heroes-dune-part-three-review/",
+      "date": "2026-12-24T11:00:00+00:00",
+      "author": "Paul Marchbanks",
+      "summary": "Speculative fiction specializes in the heroic ideal, offering new paragons to match humanity’s latest, most pervasive challenges. Today’s costumed champions parry the violence of mentally ill adversaries with compassion as often as combat, ordinary citizens outmaneuver sci-fi despots whose abuses of",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christianity Today</span>\n                </div>\n                <p>Speculative fiction specializes in the heroic ideal, offering new paragons to match humanity’s latest, most pervasive challenges. Today’s costumed champions parry the violence of mentally ill adversaries with compassion as often as combat, ordinary citizens outmaneuver sci-fi despots whose abuses of technology anticipate or reflect those in our own world, and wielders of magical rings <a class=\"more-link\" href=\"https://www.christianitytoday.com/2026/12/we-need-uncertain-heroes-dune-part-three-review/\">Read more...</a></p>\n<p>The post <a href=\"https://www.christianitytoday.com/2026/12/we-need-uncertain-heroes-dune-part-three-review/\">We Need Uncertain Heroes</a> appeared first on <a href=\"https://www.christianitytoday.com\">Christianity Today</a>.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.christianitytoday.com/2026/12/we-need-uncertain-heroes-dune-part-three-review/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/dune-three_e3decc.png?resize=1200,628",
+      "smallThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/dune-three_e3decc.png?resize=1200,628",
+      "largeThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/dune-three_e3decc.png?resize=1200,628",
+      "commentsEnabled": false,
+      "categories": [
+        "News"
+      ],
+      "images": [
+        {
+          "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/dune-three_e3decc.png?resize=1200,628",
+          "id": "img-0462369e828d"
+        }
+      ]
+    },
+    {
       "id": "8e0d81d95bbd",
       "type": "article",
       "subtype": "custom",
@@ -21,30 +45,6 @@
         {
           "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/roundtable.jpg?resize=1200,628",
           "id": "img-8e0d81d95bbd"
-        }
-      ]
-    },
-    {
-      "id": "78d48285b8ef",
-      "type": "article",
-      "subtype": "custom",
-      "title": "Christianity Today’s Top News Stories of 2026",
-      "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-      "date": "2026-12-23T11:00:00+00:00",
-      "author": "CT Editors",
-      "summary": "This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-ground reporting in places from Zambia to Minnesota. Here we rank what were the most significant developments for the church across the world. 10. Suffering in Ukrai",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christianity Today</span>\n                </div>\n                <p>This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-ground reporting in places from Zambia to Minnesota. Here we rank what were the most significant developments for the church across the world. 10. Suffering in Ukraine as War Drags On Four years after <a class=\"more-link\" href=\"https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/\">Read more...</a></p>\n<p>The post <a href=\"https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/\">Christianity Today’s Top News Stories of 2026</a> appeared first on <a href=\"https://www.christianitytoday.com\">Christianity Today</a>.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
-      "smallThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
-      "largeThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
-      "commentsEnabled": false,
-      "categories": [
-        "News"
-      ],
-      "images": [
-        {
-          "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
-          "id": "img-78d48285b8ef"
         }
       ]
     },
@@ -145,122 +145,74 @@
       ]
     },
     {
-      "id": "c299069a59d5",
+      "id": "5e4af56e29ce",
       "type": "article",
       "subtype": "custom",
-      "title": "Bringing Jews to Israel takes precedence over strengthening Diaspora, Liberman tells 'Post'",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919154",
-      "date": "2026-12-23T14:52:51+00:00",
-      "author": "BY ZVIKA KLEIN AND YONAH JEREMY BOB",
-      "summary": "Avigdor Liberman told The Jerusalem Post that ideology drove the decision to absorb the Diaspora Affairs Ministry into the Aliyah and Integration Ministry.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Israel Beyteinu party head Avigdor Liberman at the Democracy Festival, at the BIG mall in Glilot, ahead of the Israeli elections on October 13, 2026. (photo credit: AVSHALOM SASSONI/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2038,w_3060/743561\" title=\"Israel Beyteinu party head Avigdor Liberman at the Democracy Festival, at the BIG mall in Glilot, ahead of the Israeli elections on October 13, 2026. (photo credit: AVSHALOM SASSONI/FLASH90)\" /><br />Avigdor Liberman told The Jerusalem Post that ideology drove the decision to absorb the Diaspora Affairs Ministry into the Aliyah and Integration Ministry.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919154\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
+      "title": "Israel Police brace for nationwide protests against Eisenkot gov't",
+      "url": "https://www.jpost.com/israel-news/article-919283",
+      "date": "2026-12-24T13:33:34+00:00",
+      "author": "BY YANIR YAGNA",
+      "summary": "Demonstrations are scheduled at 51 locations across Israel on Thursday, with most beginning at 7:30 p.m., as police brace for further unrest following a series of violent anti-government protests.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Right-wing activists block the traffic and clash with police at the Chords Bridge at the entrance to Jerusalem during a protest against the newly formed government led by Prime Minister Gadi Eisenkot and its reliance on the support of Arab parties, December 21, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5464,w_8192/751778\" title=\"Right-wing activists block the traffic and clash with police at the Chords Bridge at the entrance to Jerusalem during a protest against the newly formed government led by Prime Minister Gadi Eisenkot and its reliance on the support of Arab parties, December 21, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)\" /><br />Demonstrations are scheduled at 51 locations across Israel on Thursday, with most beginning at 7:30 p.m., as police brace for further unrest following a series of violent anti-government protests.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/article-919283\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751778",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751778",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751778",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
-          "id": "img-c299069a59d5"
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751778",
+          "id": "img-5e4af56e29ce"
         }
       ]
     },
     {
-      "id": "9c9e20af4873",
+      "id": "12d1e7a9cb07",
       "type": "article",
       "subtype": "custom",
-      "title": "Eisenkot, UK's Burnham discuss bilateral relations, issues incl. Gaza, West Bank, Iran, Lebanon",
-      "url": "https://www.jpost.com/international/article-919184",
-      "date": "2026-12-23T19:14:12+00:00",
+      "title": "Assassinated Iranian chemist worked on covert nuclear, missile programs, documents show",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-919248",
+      "date": "2026-12-24T11:34:43+00:00",
       "author": "BY JAMES GENN",
-      "summary": "Eisenkot also updated Burnham on Tuesday's talks with US President Donald Trump at Mar-a-Lago.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Israel\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3061,w_4592/751910\" /><br />Eisenkot also updated Burnham on Tuesday's talks with US President Donald Trump at Mar-a-Lago.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/international/article-919184\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
+      "summary": "An Iran International investigation links Reza Shahrabi Farahani, killed in a car bombing near Tehran, to Iran's covert nuclear and IRGC missile programs.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Iranian emergency services respond to the scene of a car explosion in Safadasht, Iran, on December 20, 2026. (photo credit: SECTION 27A COPYRIGHT ACT)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751563\" title=\"Iranian emergency services respond to the scene of a car explosion in Safadasht, Iran, on December 20, 2026. (photo credit: SECTION 27A COPYRIGHT ACT)\" /><br />An Iran International investigation links Reza Shahrabi Farahani, killed in a car bombing near Tehran, to Iran's covert nuclear and IRGC missile programs.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/middle-east/iran-news/article-919248\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751563",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751563",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751563",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
-          "id": "img-9c9e20af4873"
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751563",
+          "id": "img-12d1e7a9cb07"
         }
       ]
     },
     {
-      "id": "f314a6a948d4",
+      "id": "c1b322c71bd1",
       "type": "article",
       "subtype": "custom",
-      "title": "UN appoints Catherine Pollard as temporary caretaker after deadlock on Guterres replacement",
-      "url": "https://www.jpost.com/international/article-919189",
-      "date": "2026-12-23T20:55:45+00:00",
-      "author": "BY REUTERS",
-      "summary": "UN experts described Pollard as an astute, straight-talking administrator who has helped the organization cope with ​a liquidity crunch and who could keep it afloat until Guterres is replaced.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Guyanese diplomat Catherine Pollard speaks after being confirmed as interim UN Secretary General during a plenary meeting of the General Assembly at the United Nations headquarters in New York on December 23, 2026.  (photo credit: CHARLY TRIBALLEAU / AFP via Getty Images)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3131,w_4889/752071\" title=\"Guyanese diplomat Catherine Pollard speaks after being confirmed as interim UN Secretary General during a plenary meeting of the General Assembly at the United Nations headquarters in New York on December 23, 2026.  (photo credit: CHARLY TRIBALLEAU / AFP via Getty Images)\" /><br />UN experts described Pollard as an astute, straight-talking administrator who has helped the organization cope with ​a liquidity crunch and who could keep it afloat until Guterres is replaced.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/international/article-919189\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
+      "title": "'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+      "date": "2026-12-24T10:13:41+00:00",
+      "author": "BY GABRIEL COLODRO/THE MEDIA LINE",
+      "summary": "Israel’s new prime minister secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"US President Donald Trump and Israeli Prime Minister Gadi Eisenkot shake hands during a meeting at Mar-a-Lago in Palm Beach, Florida, US December 22, 2026. (photo credit: REUTERS/Nathan Howard)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935\" title=\"US President Donald Trump and Israeli Prime Minister Gadi Eisenkot shake hands during a meeting at Mar-a-Lago in Palm Beach, Florida, US December 22, 2026. (photo credit: REUTERS/Nathan Howard)\" /><br />Israel’s new prime minister secured American backing for military action against Hamas if it refuses to disarm, but returned from Florida with few assurances about the future of US military aid.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751935",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751935",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751935",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
-          "id": "img-f314a6a948d4"
-        }
-      ]
-    },
-    {
-      "id": "d2df73286f75",
-      "type": "article",
-      "subtype": "custom",
-      "title": "Welcoming Jesus",
-      "url": "https://odb.org/2026/12/24/",
-      "date": "2026-12-24T00:00:00+00:00",
-      "author": "Lisa M. Samra",
-      "summary": "In a beautiful little book of poetry entitled Kneeling in Bethlehem, poet Ann Weems asks us to consider that each of our hearts “contains a Bethlehem,” the ancient little town in Israel where Joseph and his pregnant wife, Mary, went to take part in a census ordered by the Roman government. Mary gave",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Our Daily Bread</span>\n                </div>\n                <p>In a beautiful little book of poetry entitled Kneeling in Bethlehem, poet Ann Weems asks us to consider that each of our hearts “contains a Bethlehem,” the ancient little town in Israel where Joseph and his pregnant wife, Mary, went to take part in a census ordered by the Roman government. Mary gave birth to Jesus and “placed him in a manger, because there was no guest room available for them”</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://odb.org/2026/12/24/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "smallThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "largeThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "commentsEnabled": false,
-      "categories": [
-        "Devotional"
-      ],
-      "images": [
-        {
-          "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-          "id": "img-d2df73286f75"
-        }
-      ]
-    },
-    {
-      "id": "7917a85e4056",
-      "type": "article",
-      "subtype": "custom",
-      "title": "Falling in Love with Jesus",
-      "url": "https://odb.org/2026/12/23/",
-      "date": "2026-12-23T00:00:00+00:00",
-      "author": "Alyson Kieda",
-      "summary": "Jessica was a sixteen-year-old who had recently left a troubled home life. She turned to the church for answers. She knew about Jesus but said she didn’t know “the depths and beauty of having a relationship with Him.”",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Our Daily Bread</span>\n                </div>\n                <p>Jessica was a sixteen-year-old who had recently left a troubled home life. She turned to the church for answers. She knew about Jesus but said she didn’t know “the depths and beauty of having a relationship with Him.”</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://odb.org/2026/12/23/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "smallThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "largeThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "commentsEnabled": false,
-      "categories": [
-        "Devotional"
-      ],
-      "images": [
-        {
-          "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-          "id": "img-7917a85e4056"
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751935",
+          "id": "img-c1b322c71bd1"
         }
       ]
     },
@@ -313,26 +265,26 @@
       ]
     },
     {
-      "id": "6e2023c30829",
+      "id": "3e733b0d422f",
       "type": "article",
       "subtype": "custom",
-      "title": "His Name Will Be Called Mighty God and Everlasting Father",
-      "url": "https://harvest.org/resources/devotion/his-name-will-be-called-mighty-god-and-everlasting-father/",
-      "date": "2026-12-23T08:01:27+00:00",
+      "title": "His Name Will Be Called Prince of Peace",
+      "url": "https://harvest.org/resources/devotion/his-name-will-be-called-prince-of-peace/",
+      "date": "2026-12-24T08:01:27+00:00",
       "author": "Alexis Rinke",
-      "summary": "God, the heavenly Father, takes up residence in the heart of everyone who believes in Christ.\nThe post His Name Will Be Called Mighty God and Everlasting Father appeared first on Harvest.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Greg Laurie Daily Devotion</span>\n                </div>\n                <p>God, the heavenly Father, takes up residence in the heart of everyone who believes in Christ.</p>\n<p>The post <a href=\"https://harvest.org/resources/devotion/his-name-will-be-called-mighty-god-and-everlasting-father/\">His Name Will Be Called Mighty God and Everlasting Father</a> appeared first on <a href=\"https://harvest.org\">Harvest</a>.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://harvest.org/resources/devotion/his-name-will-be-called-mighty-god-and-everlasting-father/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-15-1.jpg",
-      "smallThumbnail": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-15-1.jpg",
-      "largeThumbnail": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-15-1.jpg",
+      "summary": "Jesus can bring genuine peace to your life.\nThe post His Name Will Be Called Prince of Peace appeared first on Harvest.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Greg Laurie Daily Devotion</span>\n                </div>\n                <p>Jesus can bring genuine peace to your life.</p>\n<p>The post <a href=\"https://harvest.org/resources/devotion/his-name-will-be-called-prince-of-peace/\">His Name Will Be Called Prince of Peace</a> appeared first on <a href=\"https://harvest.org\">Harvest</a>.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://harvest.org/resources/devotion/his-name-will-be-called-prince-of-peace/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-16-1.jpg",
+      "smallThumbnail": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-16-1.jpg",
+      "largeThumbnail": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-16-1.jpg",
       "commentsEnabled": false,
       "categories": [
         "Devotional"
       ],
       "images": [
         {
-          "url": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-15-1.jpg",
-          "id": "img-6e2023c30829"
+          "url": "https://harvest.org/wp-content/uploads/DEVO_ORG_NOV_2026-16-1.jpg",
+          "id": "img-3e733b0d422f"
         }
       ]
     },
@@ -409,50 +361,50 @@
       ]
     },
     {
-      "id": "f9a4eb26c289",
+      "id": "0a581456b388",
       "type": "article",
       "subtype": "custom",
-      "title": "5 Ways to Greet All the New Faces at Church This Christmas",
-      "url": "https://www.crosswalk.com/slideshows/ways-to-greet-all-the-new-faces-at-church-this-christmas.html",
-      "date": "2026-12-22T13:02:00+00:00",
-      "author": "Emma Danzey",
-      "summary": "Whether you have walked with God for one year or most of your days, it is your responsibility to look toward others and greet them like Christ.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Faith &amp; Life | Crosswalk</span>\n                </div>\n                Whether you have walked with God for one year or most of your days, it is your responsibility to look toward others and greet them like Christ.\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/slideshows/ways-to-greet-all-the-new-faces-at-church-this-christmas.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://media.swncdn.com/via/images/2022/12/13/28738/28738-christmas-church-gettyimages-winyuu_source_file.jpg",
-      "smallThumbnail": "https://media.swncdn.com/via/images/2022/12/13/28738/28738-christmas-church-gettyimages-winyuu_source_file.jpg",
-      "largeThumbnail": "https://media.swncdn.com/via/images/2022/12/13/28738/28738-christmas-church-gettyimages-winyuu_source_file.jpg",
+      "title": "9 Things to Know about the First Christmas",
+      "url": "https://www.crosswalk.com/special-coverage/christmas-and-advent/things-to-know-about-the-first-christmas.html",
+      "date": "2026-12-24T05:43:00+00:00",
+      "author": "Britt Mooney",
+      "summary": "",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Faith &amp; Life | Crosswalk</span>\n                </div>\n                \n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/special-coverage/christmas-and-advent/things-to-know-about-the-first-christmas.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://media.swncdn.com/via/17306-christmas-ornaments-robert-thiemann-unsplash.jpg",
+      "smallThumbnail": "https://media.swncdn.com/via/17306-christmas-ornaments-robert-thiemann-unsplash.jpg",
+      "largeThumbnail": "https://media.swncdn.com/via/17306-christmas-ornaments-robert-thiemann-unsplash.jpg",
       "commentsEnabled": false,
       "categories": [
         "Faith & Life"
       ],
       "images": [
         {
-          "url": "https://media.swncdn.com/via/images/2022/12/13/28738/28738-christmas-church-gettyimages-winyuu_source_file.jpg",
-          "id": "img-f9a4eb26c289"
+          "url": "https://media.swncdn.com/via/17306-christmas-ornaments-robert-thiemann-unsplash.jpg",
+          "id": "img-0a581456b388"
         }
       ]
     },
     {
-      "id": "df16dc44cf2d",
+      "id": "8908a8d394ed",
       "type": "article",
       "subtype": "custom",
-      "title": "6 Ways to Battle Health Worries",
-      "url": "https://www.crosswalk.com/faith/mental-health/6-ways-to-battle-health-worries.html",
-      "date": "2026-12-22T13:01:00+00:00",
-      "author": "Vivian Bricker",
+      "title": "Christmas Carols, Their History, and Why to Share it with Your Kids",
+      "url": "https://www.crosswalk.com/family/parenting/christmas-carols-their-history-and-why-to-share-it-with-your-kids.html",
+      "date": "2026-12-24T05:44:00+00:00",
+      "author": "Jaime Jo Wright",
       "summary": "",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Faith &amp; Life | Crosswalk</span>\n                </div>\n                \n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/faith/mental-health/6-ways-to-battle-health-worries.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://media.swncdn.com/via/images/2025/02/06/39929/39929-gettyimages-1493440584_source_file.jpg",
-      "smallThumbnail": "https://media.swncdn.com/via/images/2025/02/06/39929/39929-gettyimages-1493440584_source_file.jpg",
-      "largeThumbnail": "https://media.swncdn.com/via/images/2025/02/06/39929/39929-gettyimages-1493440584_source_file.jpg",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Faith &amp; Life | Crosswalk</span>\n                </div>\n                \n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/family/parenting/christmas-carols-their-history-and-why-to-share-it-with-your-kids.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://media.swncdn.com/via/16687-gettyimages-478837367-mkucova.jpg",
+      "smallThumbnail": "https://media.swncdn.com/via/16687-gettyimages-478837367-mkucova.jpg",
+      "largeThumbnail": "https://media.swncdn.com/via/16687-gettyimages-478837367-mkucova.jpg",
       "commentsEnabled": false,
       "categories": [
         "Faith & Life"
       ],
       "images": [
         {
-          "url": "https://media.swncdn.com/via/images/2025/02/06/39929/39929-gettyimages-1493440584_source_file.jpg",
-          "id": "img-df16dc44cf2d"
+          "url": "https://media.swncdn.com/via/16687-gettyimages-478837367-mkucova.jpg",
+          "id": "img-8908a8d394ed"
         }
       ]
     },
@@ -505,6 +457,30 @@
       ]
     },
     {
+      "id": "a4eb4e3d4e03",
+      "type": "article",
+      "subtype": "custom",
+      "title": "The Nativity Scene: A Gift From St. Francis",
+      "url": "https://www.wordonfire.org/articles/the-nativity-scene-a-gift-from-st-francis/",
+      "date": "2026-12-24T11:00:00+00:00",
+      "author": "Isabelle Larivee",
+      "summary": "Isabelle Larivee\n\nWhen you’re giving presents to loved ones and thanking them for the gifts they gave you, don’t forget to thank St. Francis for the nativity scene.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Catholic Teaching | Word on Fire</span>\n                </div>\n                <p><a href=\"https://www.wordonfire.org/author/isabelle-larivee/\">Isabelle Larivee</a></p>\n<figure><img alt=\"Nativity Scene\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17070702/ingmar-2IoZzZLLbDI-unsplash-540x360.jpg\" style=\"margin-bottom: 15px;\" width=\"540\" /></figure>\n<p></p>\n\n\n\n<p class=\"has-drop-cap\">The pontiff considered the haggard friar in the Vatican. Francis looked hardly different from the lepers he cared for so tenderly. He was not an old man, but his eyesight was failing him. Illness, travel, and fasting had taken considerable weight from his body. In fraying, dirty robes, he awaited the pope’s verdict on his rule of life that he would rather have not written. The same impulsive romantic who gave away his father’s stock and stripped himself in the town square, Francis wanted his friars to simply live their lives in accordance with the Gospels. But, upon his return from the Holy Land in 1220, he found his followers had deviated from his original vision. They wanted a rule, and in 1221 he wrote one for them. But it was too ambiguous, too free. At their beseeching, he spent forty days praying, fasting, and revising it to be more legalistic. And now, an exhausted Francis arrived at the Eternal City to receive the decision of Pope Honorius III. </p>\n\n\n\n<p>It was November 29, 1223, and the Holy Father gave his approval. Time to walk back home—wherever that might be. The air was cold, Francis was tired, going blind, still bothered by a legalism that wasn’t in his nature, and he wanted to be somewhere quiet. He set his sights on Greccio, a little town he loved for its simple faith. It was mid-December before his dirty feet staggered into the familiar, rocky outskirts and entered the peaceful solitude of his hermitage that the townspeople had built for him some time before. He slumped down in what must have been a tired mixture of relief and aggravation. The <a href=\"https://www.secularfranciscansusa.org/2023/06/st-francis-and-the-rule-of-1223/\" rel=\"noreferrer noopener\" target=\"_blank\">Rule of 1223</a> was not what Francis had wanted. </p>\n\n\n\n<p>He wanted the Gospel. <a href=\"https://www.amazon.com/dp/0366759299\" rel=\"noreferrer noopener\" target=\"_blank\">According to Br. Thomas of Celano</a>, the friar’s “highest aim, foremost desire, and greatest intention was to pay heed to the holy Gospel in all things and through all things. . . . So thoroughly did the humility of the Incarnation and the charity of the Passion occupy his memory that he scarcely wanted to think of anything else.” His travels in the Holy Land had been such a sweet consolation to him, and seeing the holy sites themselves made the life of Christ more tangible. Why not try to give the same thing to his beloved Greccio? </p>\n\n\n\n<p>In two weeks, it would be Christmas, and St. Francis called upon a friend of his, Lord Giovanni Velita. The depleted friar told his noble friend to prepare a cave, “For I would make memorial of that Child,” he said, “who was born in Bethlehem, and in some sort behold with bodily eyes His infant hardships; how He lay in a manger on the hay, with the ox and the ass standing by.” A cave was prepared, a manger constructed, and Francis waited with great anticipation for December 25. </p>\n\n\n\n<figure class=\"wp-block-pullquote alignwide\"><blockquote><p>The soldier watched in amazement as St. Francis scooped the Baby up into his arms and held him tenderly to his chest. </p></blockquote></figure>\n\n\n\n<p>The night before Christmas finally arrived and all of Greccio came to see the novel scene. Live animals stood obediently within, and at the center was a manger filled with hay. Giovanni gleefully looked at his handiwork, now admired by the whole town. Everyone carried a torch or a candle in their hand, dissolving the darkness and biting back the cold, the place was bright as day. “There Simplicity was honored, Poverty exalted, Humility commended; and of Greccio there was made as it were a new Bethlehem.” </p>\n\n\n\n<p>Francis was overcome with joy. At least in Greccio, his simple delight in the Gospels was shared. In the candlelight, he may not have been able to see it all very well, but he could certainly smell the animals; he could hear them move, snort, bleat, and tug at the hay. Midnight Mass was celebrated over the manger, and Francis, with delight in his chest and renewed color to his face, had more energy in his eyes and peace about his gaunt shoulders. As the humble deacon he was, he proclaimed his beloved Gospel. The crowd, simple faithful of all ages, held their candles and listened to their beloved Francis begin his sermon. Maybe he held a long pause before he spoke the first word, built up to a surreal and tender moment in his preaching that was interrupted by the donkey standing next to him. Maybe the sheep chimed in, followed by a roar of laughter and Francis’s mirthful play at bleating back at them. And maybe, at some point, his emotions took hold of him as he looked at the people and saw their hearts touched by the “new Bethlehem” he tried to give them. </p>\n\n\n\n<p>The rest of that Mass was emotional for him. There was a bold, renowned soldier carrying a candle at the cave that night, and he claimed to have seen a miracle. It may have been that none of the mothers wanted their baby in the manger with all those animals, or it may have been that, when they tried, the baby got too fussy. In any case, the manger at the center of it all was empty save for a bit of hay. However, at some point, the soldier looked up to see that a beautiful infant had miraculously appeared. The Baby smiled at Francis. He may have smiled back, or he may have been too much in awe to do anything intelligible before the baby, the Christ Child come to see him. Francis approached the manger and stooped down closer to the Son of Mary. The soldier watched in amazement as St. Francis scooped the Baby up into his arms and held him tenderly to his chest. </p>\n\n\n\n<p>The hay that touched Baby Jesus proved to be miraculous. News spread about Francis’s Christmas visit from the Lord, and the townspeople started going to retrieve the hay in emergencies. A woman was giving birth when the labor turned dangerous, but some of the hay was placed on her, and she and her baby were safe. More healings were received through the hay for men, women, children, and even sick animals. To this day, it is tradition to put some nativity hay in your wallet so you never go hungry. </p>\n\n\n\n<p>The little town of Greccio still reenacts the story annually. I wonder if Francis had any idea the impact what he gave the world would have when he made that first nativity scene. Catholics and Protestants alike enjoy their own “new Bethlehem” every Christmas. Whether it’s at church, a small one on a table at home, a large display on the front yard, or a children’s play, this year, it will be the 803rd installment in a long succession of nativity scenes since the first in 1223 in Greccio. I wouldn’t be surprised if the friar still watches each display with delight from heaven. He is a powerful intercessor for any Christmas needs, especially if you need help with your nativity scene. </p>\n\n\n\n<p>So, when you’re giving presents to loved ones and thanking them for the gifts they gave you, don’t forget to thank St. Francis for the nativity scene.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.wordonfire.org/articles/the-nativity-scene-a-gift-from-st-francis/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17070702/ingmar-2IoZzZLLbDI-unsplash-scaled.jpg",
+      "smallThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17070702/ingmar-2IoZzZLLbDI-unsplash-scaled.jpg",
+      "largeThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17070702/ingmar-2IoZzZLLbDI-unsplash-scaled.jpg",
+      "commentsEnabled": false,
+      "categories": [
+        "Catholic Teaching"
+      ],
+      "images": [
+        {
+          "url": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17070702/ingmar-2IoZzZLLbDI-unsplash-scaled.jpg",
+          "id": "img-a4eb4e3d4e03"
+        }
+      ]
+    },
+    {
       "id": "63c4592f48cc",
       "type": "article",
       "subtype": "custom",
@@ -525,30 +501,6 @@
         {
           "url": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/23104149/BAL_7315291-scaled-e1798040586480.jpg",
           "id": "img-63c4592f48cc"
-        }
-      ]
-    },
-    {
-      "id": "74006d439248",
-      "type": "article",
-      "subtype": "custom",
-      "title": "From Razor Caps to Paper Crowns: Two Ways Through ‘In the Bleak Midwinter’",
-      "url": "https://www.wordonfire.org/articles/from-razor-caps-to-paper-crowns-two-ways-through-in-the-bleak-midwinter/",
-      "date": "2026-12-23T11:00:00+00:00",
-      "author": "Johanna Duncan",
-      "summary": "Johanna Duncan\n\nThey belong to the same generation, and both saw death swiftly approaching, but they each faced it with a different hat—a different approach.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Catholic Teaching | Word on Fire</span>\n                </div>\n                <p><a href=\"https://www.wordonfire.org/author/johanna-duncan/\">Johanna Duncan</a></p>\n<figure><img alt=\"Tommy Shelby and Jared Harris\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17074416/tommy-shelby-and-jared-harris-640x360.jpg\" style=\"margin-bottom: 15px;\" width=\"640\" /></figure>\n<p id=\"h-johanna-duncan\"></p>\n\n\n\n<p class=\"has-drop-cap\">There’s a recurring scene in the hit show <em><a href=\"https://www.imdb.com/title/tt2442560/\" rel=\"noreferrer noopener\" target=\"_blank\">Peaky Blinders</a></em> that has always caught my attention. The show revolves around the Shelby brothers and their gang in Birmingham during the post-WWI period. The show constantly touches on the wounds that the war left on the men of that generation, and there are flashbacks to their worst moments in the trenches when they would recite the poem “<a href=\"https://www.poetryfoundation.org/poems/53216/in-the-bleak-midwinter\" rel=\"noreferrer noopener\" target=\"_blank\">In The Bleak Midwinter</a>.” But here is the thing: They never finish it.&nbsp;</p>\n\n\n\n<p>The Shelby brothers <a href=\"https://www.youtube.com/shorts/56yHHMz7IjI\" rel=\"noreferrer noopener\" target=\"_blank\">only recite the opening lines</a>, which evoke a moment of direness so deep it invites an inevitable surrender. They recite it as if accepting surrender and mortality, but somehow, the brothers always manage to survive and never fully surrender—never in the war and never in their lives of crime. Instead, they adjust their razor caps and go on.</p>\n\n\n\n<p>The gang and show are called Peaky Blinders as a reference to the razors in the gang members’ hats, which are used to blind their opponents with a quick face swipe during street fights. This makes the hats both an identity and a weapon. The gesture of putting them on and adjusting them after surviving the near-death experiences marks each moment of vulnerability as they resist surrender and arm themselves again.&nbsp;</p>\n\n\n\n<p>The opening line of “In The Bleak Midwinter” returns across all six seasons of <em>Peaky Blinders</em>, usually at the edge of a grave or, at one point, while nooses are around their necks. It is part of a recurring theme that runs through these men’s minds: the idea that they should’ve died in the war and everything after is borrowed time.</p>\n\n\n\n<p>The line becomes a password or code among men who should have died, should have succumbed to surrender but didn’t. It means <em>we have been here before, we’ve feared and suffered greatly, we’ve lived bravely</em>. What it never means, for the Peaky Blinders, is what the poem’s author Christina Rossetti really meant by her words.</p>\n\n\n\n<figure class=\"wp-block-pullquote alignwide\"><blockquote><p>The brothers always manage to survive and never fully surrender—never in the war and never in their lives of crime. Instead, they adjust their razor caps and go on.</p></blockquote></figure>\n\n\n\n<p>Rossetti’s poem, first published in 1872 as “A Christmas Carol,” opens exactly where the Shelbys’ lives revolve:</p>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p>In the bleak midwinter, frosty wind made moan,<br />Earth stood hard as iron, water like a stone;<br />Snow had fallen, snow on snow, snow on snow,<br />In the bleak midwinter, long ago.</p>\n</blockquote>\n\n\n\n<p>Her words paint a picture of a season when the ground stops yielding, and one begins to harden with it. Tommy Shelby is the fearless leader of the Peaky Blinders, and his life since the war has become exactly that. France took his faith and his whole heart; he became an atheist, declaring that all religion is a foolish answer to a foolish question. While we don’t know too much about who Tommy was before the war, we do know that the post-war Tommy is a firm believer in the lie that the only safe heart is a guarded one. Over six seasons, Tommy buries his first wife, brothers, cousins, then an aunt who was more like a mother, and eventually, his little daughter Ruby. Each grave hardens Tommy more and more. There’s no pain he can’t survive or problem he can’t solve.&nbsp;</p>\n\n\n\n<p>In season 5, episode 1, Tommy puts down his sick horse, which is a traumatizing experience for his young son. Tommy, knowing that the child had discussed the topic with his uncle Arthur (Tommy’s older brother and a recent convert), asks, “Did Arthur explain?” His son answers, “He said it’s God’s will. But you’re not God!” The boy storms away, and in his absence, Tommy answers, “No, I am not God. Not yet.”&nbsp;</p>\n\n\n\n<p>This is why it wouldn’t make sense for Tommy to recite the full poem.&nbsp;</p>\n\n\n\n<p>The poem continues:&nbsp;</p>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p>Our God, Heaven cannot hold Him, nor earth sustain;<br />Heaven and earth shall flee away when He comes to reign.<br />In the bleak midwinter a stable place sufficed<br />The Lord God Almighty, Jesus Christ.</p>\n</blockquote>\n\n\n\n<p>The God whom heaven cannot hold comes to earth as the Peaky Blinders recite the poem in the midst of their suffering. He comes as a defenseless newborn and as an answer to the bleak midwinter. He is neither an escape from the cold nor protection against it; he is an answer to it, for it is in giving our hearts that we are freed. It is in this selfless gift that we experience love in its full depth.&nbsp;</p>\n\n\n\n<p>The poem closes with the powerful lines:</p>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p>What can I give Him, Poor as I am?&nbsp;<br />If I were a shepherd I would bring a lamb;&nbsp;<br />If I were a Wise Man I would do my part;&nbsp;<br />Yet what I can I give Him, Give my heart.</p>\n</blockquote>\n\n\n\n                    \n<section class=\"in-article-featured in-article-featured in-article-featured-block_69af43425315e900201bfb351b84af33 in-article-featured-block_69af43425315e900201bfb351b84af33 liturgy-of-the-hours-2e\" id=\"in-article-featured-block_69af43425315e900201bfb351b84af33\">\n\n    \n    <div class=\"in-article-featured-content \">\n\n                    \n            <a href=\"https://www.liturgyofthehours.com/\">\n                <div class=\"in-article-featured-image\">\n                    <img alt=\"Liturgy of the Hours 2nd Edition\" class=\"attachment-thumbnail size-thumbnail\" height=\"180\" src=\"https://woforgmedia.wordonfire.org/wp-content/uploads/2026/07/01100725/LOTH-2E-6535-Digital-270x180.jpg\" width=\"270\" />                </div>\n            </a>\n        \n        <div class=\"in-article-featured-other-content with-image\">\n                            \n                                            <div class=\"featured-title sp-pb-xs-e\">\n                            Word on Fire&#8217;s Liturgy of the Hours is Here!                        </div>\n                    \n                    \n                    \n                    \n                    \n                \n                    \n                    \n                                            <a class=\"featured-cta-button cta-button liturgy-of-the-hours-2e \" href=\"https://www.liturgyofthehours.com/\" id=\"liturgy-of-the-hours-2e\">\n                            Order Your Set Today                        </a>\n                    \n                    \n                    \n                                    </div>\n    </div>\n</section>\n            \n\n\n\n<p>Ultimately, the one thing God desires above all—and the one thing he cannot have unless we give it to him—is our hearts.&nbsp;</p>\n\n\n\n<p class=\"has-text-align-center\" style=\"font-size: 30px;\">***</p>\n\n\n\n<p>In contrast, another drama shows us what reciting the poem to the end looks like.</p>\n\n\n\n<p>There is a poignant scene in the first season of <em><a href=\"https://www.imdb.com/title/tt4786824/\" rel=\"noreferrer noopener\" target=\"_blank\">The Crown</a></em> that never fails to tease the tear glands. It is Christmas 1951, and the royal family is gathered at Sandringham. King George VI has been told he has lung cancer, and he knows this will be his last Christmas. Certain details on what really happened and what’s depicted in the show vary, but this part is true: King George VI never wanted the crown, and he was never supposed to be king since his healthy and likable older brother was the one destined to carry that responsibility. But when his older brother abdicated in 1936 to marry Wallis Simpson, Albert (later named King George VI), a shy man with a stammer who had never been groomed to rule, reportedly wept at the news.&nbsp;</p>\n\n\n\n<p>He suffered the pain of what was a family and national betrayal. It was not just the abdication but the fact that his older brother had turned against the English cause and was sympathizing with the Nazis. Within three years, George VI was carrying his country through the Second World War, which was one of England’s bleakest winters. Many historians believe that this contributed to his cancer and early death.</p>\n\n\n\n<p>But on that Christmas in 1951, carolers came up from the village to sing for the royal family. They sang “In the Bleak Midwinter.” As they enter the room, a little girl steps forward with a gift: a paper crown. The king puts it on, and as the carolers sing, King George VI, who, at that point, had borne the weight of the real crown for fifteen years, walks away from his family and towards the carolers. As the camera zooms in on the king’s face, we see him in tears, reciting the closing line that Tommy Shelby couldn’t bring himself to recite: “<a href=\"https://www.youtube.com/watch?v=x_OAKuXvgBc&amp;t=9s\" rel=\"noreferrer noopener\" target=\"_blank\">What can I give him? Give my heart.</a>”</p>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n\n</div></figure>\n\n\n\n<p></p>\n\n\n\n<p class=\"has-text-align-center\" style=\"font-size: 30px;\">***</p>\n\n\n\n<p></p>\n\n\n\n<p>The hats worn by Tommy Shelby and King George VI are visual representations of the difference it makes to give our hearts. Tommy’s flat cap with razors sewn into the brim is a symbol of the identity of the Peaky Blinders—a defense weapon for the men who are always violently guarded. Instead of finishing the poem, Tommy adjusts his flat cap. King George VI’s paper crown from a child’s hands is, in contrast, a sign of humility. Both men belong to the same generation, and both saw death swiftly approaching, but they each faced it with a different hat—a different approach.</p>\n\n\n\n<p>Few of us will ever stand on a gallows, but everyone knows a bleak midwinter, featuring not only deaths of people we love, but deaths of seasons or anything we cherish. And everyone faces the choice: Either put on a flat cap with a razor brim or put on a paper crown.&nbsp;</p>\n\n\n\n<figure class=\"wp-block-pullquote alignwide\"><blockquote><p>Both men belong to the same generation, and both saw death swiftly approaching, but they each faced it with a different hat—a different approach.</p></blockquote></figure>\n\n\n\n<p>The instinct to armor may be a matter of survival, but no human ever survives ultimate mortality. Not even Tommy Shelby. After six seasons of Tommy rising to power and surviving death multiple times, <em>Peaky Blinders</em> ends with a movie titled <a href=\"https://www.youtube.com/watch?v=lcvUGs3xaDM\" rel=\"noreferrer noopener\" target=\"_blank\"><em>The Immortal Man.</em></a> It’s no spoiler to say we all knew the film would present Tommy’s death. Tommy would finally face his mortality, but the question driving curiosity about the film is: How will he face it?&nbsp;</p>\n\n\n\n<p><em>Spoilers ahead.&nbsp;</em></p>\n\n\n\n<p>In the film, Winston Churchill offers legal redemption to the Peaky Blinders if they intercept and destroy fake bank notes the Germans are trying to inject in the British economy via the black market—a market with which the Peaky Blinders are quite familiar. The fear is that England will go bankrupt and Germany will inevitably win the war, but these criminals become their government’s finest brigade. After an epic final battle, wounded by bullets, Tommy stands and extends his arms in a crucifix-like position—no flat cap on his head. Blood drips from his body, and as a car speeds towards him, his son jumps in and saves him by pushing him out of its path.&nbsp;</p>\n\n\n\n<p>In accordance with the Peaky Blinders belief system, Tommy knows that his son has a bullet with his name on it and begs his son to shoot him as a mercy killing. It’s a flashback to the conversation he once had with his other son about putting horses down and playing God by deciding when death should come. He draws the picture by telling his son “I am a horse. You do it.” His son refuses, but Tommy insists, and as he continues to bleed, his son recognizes that his death is imminent and obeys his father. It’s not a perfect surrender, but it is surrender.&nbsp;</p>\n\n\n\n<p>A wounded Tommy bleeds to death in his son’s arms (an image evoking the <em>Pietà</em>), and his last words are “In the bleak midwinter.”&nbsp;</p>\n\n\n\n<p>In a podcast special accompanying the film, Cillian Murphy, the actor who plays Tommy Shelby <a href=\"https://www.youtube.com/watch?v=aRLU496uNWQ\" rel=\"noreferrer noopener\" target=\"_blank\">recites “In The Bleak Midwinter”</a> in full as images of Tommy’s life flash through. This marks his end, and finally, the poem is recited all the way to the end. In a poignant move, the clip adds the last words of <a href=\"https://www.youtube.com/watch?v=RIMcKer9YpI\" rel=\"noreferrer noopener\" target=\"_blank\">Tommy Shelby’s testament</a> which is read at his funeral, “I am free.”</p>\n\n\n\n<p>While for Shelby and King George, the gift of a surrendered heart came in the moment of death, this is a gift God desires of us daily. Christmas, a time of gratitude and gift-giving, is certainly a moment to reflect on it. As we prepare the celebrations, may we never forget to prepare our hearts: prepare to give it to God, and prepare to recite the poem wholeheartedly to the end.&nbsp;</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.wordonfire.org/articles/from-razor-caps-to-paper-crowns-two-ways-through-in-the-bleak-midwinter/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17074416/tommy-shelby-and-jared-harris-scaled.jpg",
-      "smallThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17074416/tommy-shelby-and-jared-harris-scaled.jpg",
-      "largeThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17074416/tommy-shelby-and-jared-harris-scaled.jpg",
-      "commentsEnabled": false,
-      "categories": [
-        "Catholic Teaching"
-      ],
-      "images": [
-        {
-          "url": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17074416/tommy-shelby-and-jared-harris-scaled.jpg",
-          "id": "img-74006d439248"
         }
       ]
     },
@@ -577,12 +529,12 @@
       ]
     },
     {
-      "id": "f3a807adcbb0",
+      "id": "643e0a1fad7a",
       "type": "article",
       "subtype": "custom",
       "title": "✝ The Man Who Sought Jesus at Night… and What Happened Next",
       "url": "https://www.youtube.com/shorts/JqjDa4hBeBM",
-      "date": "2026-12-24T01:04:24.193983+00:00",
+      "date": "2026-12-24T14:35:35.577664+00:00",
       "author": "Truth Is Calling",
       "summary": "Watch this YouTube Short from Truth Is Calling: The Man Who Sought Jesus at Night… and What Happened Next",
       "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>The Man Who Sought Jesus at Night… and What Happened Next</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/JqjDa4hBeBM\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/JqjDa4hBeBM\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
@@ -596,17 +548,17 @@
       "images": [
         {
           "url": "https://img.youtube.com/vi/JqjDa4hBeBM/maxresdefault.jpg",
-          "id": "img-f3a807adcbb0"
+          "id": "img-643e0a1fad7a"
         }
       ]
     },
     {
-      "id": "8186e6894d6b",
+      "id": "04a2f03d93c6",
       "type": "article",
       "subtype": "custom",
       "title": "✝ The Scarlet Worm Prophecy | Psalm 22, the Cross, and the Hidden Gospel in Creation #history #bible",
       "url": "https://www.youtube.com/shorts/eNLq1dOIZqs",
-      "date": "2026-12-24T01:04:24.194005+00:00",
+      "date": "2026-12-24T14:35:35.577686+00:00",
       "author": "Truth Is Calling",
       "summary": "Watch this YouTube Short from Truth Is Calling: The Scarlet Worm Prophecy | Psalm 22, the Cross, and the Hidden Gospel in Creation #history #bible",
       "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>The Scarlet Worm Prophecy | Psalm 22, the Cross, and the Hidden Gospel in Creation #history #bible</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/eNLq1dOIZqs\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/eNLq1dOIZqs\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
@@ -620,7 +572,7 @@
       "images": [
         {
           "url": "https://img.youtube.com/vi/eNLq1dOIZqs/maxresdefault.jpg",
-          "id": "img-8186e6894d6b"
+          "id": "img-04a2f03d93c6"
         }
       ]
     }
