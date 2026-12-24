@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "8e0d81d95bbd",
+      "type": "article",
+      "subtype": "custom",
+      "title": "Are Race Relations in the Church Getting Better or Worse?",
+      "url": "https://www.christianitytoday.com/2026/12/race-relations/",
+      "date": "2026-12-23T17:07:00+00:00",
+      "author": "Kristy Etheridge",
+      "summary": "Martin Luther King Jr. famously called Sunday at 11 a.m. the most segregated hour in Christian America. Over the years, pockets of believers have tried to change that. Most recently, conversations and activism around racial justice surged in 2020 but seem to have petered out. CT features editor Kris",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christianity Today</span>\n                </div>\n                <p>Martin Luther King Jr. famously called Sunday at 11 a.m. the most segregated hour in Christian America. Over the years, pockets of believers have tried to change that. Most recently, conversations and activism around racial justice surged in 2020 but seem to have petered out. CT features editor Kristy Etheridge moderated a video roundtable with <a class=\"more-link\" href=\"https://www.christianitytoday.com/2026/12/race-relations/\">Read more...</a></p>\n<p>The post <a href=\"https://www.christianitytoday.com/2026/12/race-relations/\">Are Race Relations in the Church Getting Better or Worse?</a> appeared first on <a href=\"https://www.christianitytoday.com\">Christianity Today</a>.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.christianitytoday.com/2026/12/race-relations/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/roundtable.jpg?resize=1200,628",
+      "smallThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/roundtable.jpg?resize=1200,628",
+      "largeThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/roundtable.jpg?resize=1200,628",
+      "commentsEnabled": false,
+      "categories": [
+        "News"
+      ],
+      "images": [
+        {
+          "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/roundtable.jpg?resize=1200,628",
+          "id": "img-8e0d81d95bbd"
+        }
+      ]
+    },
+    {
       "id": "78d48285b8ef",
       "type": "article",
       "subtype": "custom",
@@ -21,30 +45,6 @@
         {
           "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
           "id": "img-78d48285b8ef"
-        }
-      ]
-    },
-    {
-      "id": "995a39389c0b",
-      "type": "article",
-      "subtype": "custom",
-      "title": "The Christmas Traditions We Love",
-      "url": "https://www.christianitytoday.com/2026/12/the-christmas-traditions-we-love/",
-      "date": "2026-12-23T11:00:00+00:00",
-      "author": "Compiled by Haleluya Hadero",
-      "summary": "The Syllabus is a column that features student opinions on timely national and international topics. We aim to highlight how evangelical students in the US are thinking about important issues and how the Christian faith informs their worldview. For this column, students were asked, “What are your fa",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christianity Today</span>\n                </div>\n                <p>The Syllabus is a column that features student opinions on timely national and international topics. We aim to highlight how evangelical students in the US are thinking about important issues and how the Christian faith informs their worldview. For this column, students were asked, “What are your family’s Christmas traditions?” Here is what they said: <a class=\"more-link\" href=\"https://www.christianitytoday.com/2026/12/the-christmas-traditions-we-love/\">Read more...</a></p>\n<p>The post <a href=\"https://www.christianitytoday.com/2026/12/the-christmas-traditions-we-love/\">The Christmas Traditions We Love</a> appeared first on <a href=\"https://www.christianitytoday.com\">Christianity Today</a>.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.christianitytoday.com/2026/12/the-christmas-traditions-we-love/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/christimas-tradition-syllabus2.png?resize=1200,628",
-      "smallThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/christimas-tradition-syllabus2.png?resize=1200,628",
-      "largeThumbnail": "https://www.christianitytoday.com/wp-content/uploads/2026/12/christimas-tradition-syllabus2.png?resize=1200,628",
-      "commentsEnabled": false,
-      "categories": [
-        "News"
-      ],
-      "images": [
-        {
-          "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/christimas-tradition-syllabus2.png?resize=1200,628",
-          "id": "img-995a39389c0b"
         }
       ]
     },
@@ -97,122 +97,146 @@
       ]
     },
     {
-      "id": "66511c7f2c1c",
+      "id": "c42050488ca1",
       "type": "article",
       "subtype": "custom",
-      "title": "Crosswalk Conversations: Avengers Doomsday Discussion Guide",
-      "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/crosswalk-conversations-avengers-doomsday-discussion-guide.html",
-      "date": "2026-12-22T21:10:20+00:00",
-      "author": "Michael Foust",
-      "summary": "Avengers: Doomsday may be packed with epic battles, familiar heroes, and high-stakes action, but beneath the superhero spectacle lies a meaningful question for families: What does it truly mean to be a hero when the world around you is falling apart?&nbsp;Crosswalk Conversations: Avengers: Doomsday",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christian Headlines</span>\n                </div>\n                Avengers: Doomsday may be packed with epic battles, familiar heroes, and high-stakes action, but beneath the superhero spectacle lies a meaningful question for families: What does it truly mean to be a hero when the world around you is falling apart?&nbsp;Crosswalk Conversations: Avengers: Doomsday Movie Discussion Guide helps viewers take the themes of the movie beyond the credits, exploring courage, unity, sacrifice, the responsibility that comes with power, the battle between good and evil, and what Scripture teaches us about putting others before ourselves.Inside, you’ll find thought-provoking family discussion questions, Christian reflections, biblical insights, and a fun movie trivia quiz to see who was really paying attention. Whether you’re a longtime Marvel fan or simply enjoying a family movie night, this guide offers a meaningful opportunity to explore entertainment through a biblical lens and reflect on what it means to stand firm in your faith, love others sacrificially, and remain hopeful in the face of adversity.⬇️ Download this PDF, gather your family, and start the conversation after the credits roll!\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/headlines/contributors/michael-foust/crosswalk-conversations-avengers-doomsday-discussion-guide.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://media.swncdn.com/via/images/cms-admin/2026/12/18/111307/111307-avengers1_source_file.jpg",
-      "smallThumbnail": "https://media.swncdn.com/via/images/cms-admin/2026/12/18/111307/111307-avengers1_source_file.jpg",
-      "largeThumbnail": "https://media.swncdn.com/via/images/cms-admin/2026/12/18/111307/111307-avengers1_source_file.jpg",
+      "title": "What Psalm 91’s Popularity Reveals about Our Need for God",
+      "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/psalm-91-popularity-gods-protection-refuge.html",
+      "date": "2026-12-23T23:30:00+00:00",
+      "author": "Amber Ginter",
+      "summary": "Psalm 91's popularity reveals a longing for safety, hope, and reassurance in uncertain times. But what does God's protection really mean? Discover how this beloved passage points us toward a faithful God whose presence remains constant even when our circumstances change.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christian Headlines</span>\n                </div>\n                Psalm 91's popularity reveals a longing for safety, hope, and reassurance in uncertain times. But what does God's protection really mean? Discover how this beloved passage points us toward a faithful God whose presence remains constant even when our circumstances change.\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/headlines/contributors/guest-commentary/psalm-91-popularity-gods-protection-refuge.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://media.swncdn.com/via/9280-gettyimages-1139690005-sergioyoneda.jpg",
+      "smallThumbnail": "https://media.swncdn.com/via/9280-gettyimages-1139690005-sergioyoneda.jpg",
+      "largeThumbnail": "https://media.swncdn.com/via/9280-gettyimages-1139690005-sergioyoneda.jpg",
       "commentsEnabled": false,
       "categories": [
         "News"
       ],
       "images": [
         {
-          "url": "https://media.swncdn.com/via/images/cms-admin/2026/12/18/111307/111307-avengers1_source_file.jpg",
-          "id": "img-66511c7f2c1c"
+          "url": "https://media.swncdn.com/via/9280-gettyimages-1139690005-sergioyoneda.jpg",
+          "id": "img-c42050488ca1"
         }
       ]
     },
     {
-      "id": "3fc67310fb4f",
+      "id": "8bc369a238ba",
       "type": "article",
       "subtype": "custom",
-      "title": "‘God Doesn’t Hate Divorced People,’ Marriage Expert Jimmy Evans Says",
-      "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/god-doesnt-hate-divorced-people-marriage-expert-jimmy-evans-says.html",
-      "date": "2026-12-22T20:28:00+00:00",
-      "author": "Michael Foust",
-      "summary": "Marriage experts Jimmy Evans and John Andersen discuss the often-overlooked grief, shame and loneliness experienced by those going through divorce.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christian Headlines</span>\n                </div>\n                Marriage experts Jimmy Evans and John Andersen discuss the often-overlooked grief, shame and loneliness experienced by those going through divorce.\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/headlines/contributors/michael-foust/god-doesnt-hate-divorced-people-marriage-expert-jimmy-evans-says.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://media.swncdn.com/via/21439-istockgetty-images-plusdjedzura.jpg",
-      "smallThumbnail": "https://media.swncdn.com/via/21439-istockgetty-images-plusdjedzura.jpg",
-      "largeThumbnail": "https://media.swncdn.com/via/21439-istockgetty-images-plusdjedzura.jpg",
+      "title": "4-Time Grammy Winner Sierra Ferrell Boldly Declares Her Love for Jesus: ‘It’s Not for Show’",
+      "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/4-time-grammy-winner-sierra-ferrell-boldly-declares-her-love-for-jesus-its-not-for-show.html",
+      "date": "2026-12-23T21:51:00+00:00",
+      "author": "Adam Staten",
+      "summary": "Four-time Grammy-winning country singer Sierra Ferrell recently took to social media to boldly and proudly declare her genuine faith in God and Jesus Christ.&nbsp;",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 News | Christian Headlines</span>\n                </div>\n                Four-time Grammy-winning country singer Sierra Ferrell recently took to social media to boldly and proudly declare her genuine faith in God and Jesus Christ.&nbsp;\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.crosswalk.com/headlines/contributors/guest-commentary/4-time-grammy-winner-sierra-ferrell-boldly-declares-her-love-for-jesus-its-not-for-show.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://media.swncdn.com/via/images/cms-admin/2026/12/23/114493/114493-sierra_source_file.jpg",
+      "smallThumbnail": "https://media.swncdn.com/via/images/cms-admin/2026/12/23/114493/114493-sierra_source_file.jpg",
+      "largeThumbnail": "https://media.swncdn.com/via/images/cms-admin/2026/12/23/114493/114493-sierra_source_file.jpg",
       "commentsEnabled": false,
       "categories": [
         "News"
       ],
       "images": [
         {
-          "url": "https://media.swncdn.com/via/21439-istockgetty-images-plusdjedzura.jpg",
-          "id": "img-3fc67310fb4f"
+          "url": "https://media.swncdn.com/via/images/cms-admin/2026/12/23/114493/114493-sierra_source_file.jpg",
+          "id": "img-8bc369a238ba"
         }
       ]
     },
     {
-      "id": "a2aca0b592f2",
+      "id": "c299069a59d5",
       "type": "article",
       "subtype": "custom",
-      "title": "Liberman to demand Netanyahu face criminal charges over Iran strike plan - exclusive",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
-      "date": "2026-12-23T14:00:15+00:00",
+      "title": "Bringing Jews to Israel takes precedence over strengthening Diaspora, Liberman tells 'Post'",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919154",
+      "date": "2026-12-23T14:52:51+00:00",
       "author": "BY ZVIKA KLEIN AND YONAH JEREMY BOB",
-      "summary": "Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Defense Minister Avigdor Liberman speaks to The Jerusalem Post, December 23, 2026. (photo credit: MARC ISRAEL SELLEM)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022\" title=\"Defense Minister Avigdor Liberman speaks to The Jerusalem Post, December 23, 2026. (photo credit: MARC ISRAEL SELLEM)\" /><br />Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752022",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752022",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752022",
+      "summary": "Avigdor Liberman told The Jerusalem Post that ideology drove the decision to absorb the Diaspora Affairs Ministry into the Aliyah and Integration Ministry.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Israel Beyteinu party head Avigdor Liberman at the Democracy Festival, at the BIG mall in Glilot, ahead of the Israeli elections on October 13, 2026. (photo credit: AVSHALOM SASSONI/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2038,w_3060/743561\" title=\"Israel Beyteinu party head Avigdor Liberman at the Democracy Festival, at the BIG mall in Glilot, ahead of the Israeli elections on October 13, 2026. (photo credit: AVSHALOM SASSONI/FLASH90)\" /><br />Avigdor Liberman told The Jerusalem Post that ideology drove the decision to absorb the Diaspora Affairs Ministry into the Aliyah and Integration Ministry.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919154\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752022",
-          "id": "img-a2aca0b592f2"
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/743561",
+          "id": "img-c299069a59d5"
         }
       ]
     },
     {
-      "id": "593460657fd0",
+      "id": "9c9e20af4873",
       "type": "article",
       "subtype": "custom",
-      "title": "Eisenkot sought a fresh start with Trump, but Netanyahu's shadow loomed over Mar-a-Lago - analysis",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919094",
-      "date": "2026-12-23T08:27:22+00:00",
-      "author": "BY IDAN KWELLER",
-      "summary": "Eisenkot established a promising relationship with Trump, but his predecessor’s legacy, unresolved security issues, and domestic political challenges await him in Israel.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Prime Minister Gadi Eisenkot meets with President Donald Trump at Mar-a-Lago in Palm Beach, Florida on December 23, 2026. (photo credit: Avi Ohayon/GPO)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1164,w_1600/751949\" title=\"Prime Minister Gadi Eisenkot meets with President Donald Trump at Mar-a-Lago in Palm Beach, Florida on December 23, 2026. (photo credit: Avi Ohayon/GPO)\" /><br />Eisenkot established a promising relationship with Trump, but his predecessor’s legacy, unresolved security issues, and domestic political challenges await him in Israel.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919094\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751949",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751949",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751949",
+      "title": "Eisenkot, UK's Burnham discuss bilateral relations, issues incl. Gaza, West Bank, Iran, Lebanon",
+      "url": "https://www.jpost.com/international/article-919184",
+      "date": "2026-12-23T19:14:12+00:00",
+      "author": "BY JAMES GENN",
+      "summary": "Eisenkot also updated Burnham on Tuesday's talks with US President Donald Trump at Mar-a-Lago.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Israel\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3061,w_4592/751910\" /><br />Eisenkot also updated Burnham on Tuesday's talks with US President Donald Trump at Mar-a-Lago.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/international/article-919184\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751949",
-          "id": "img-593460657fd0"
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751910",
+          "id": "img-9c9e20af4873"
         }
       ]
     },
     {
-      "id": "1f411a4cbf92",
+      "id": "f314a6a948d4",
       "type": "article",
       "subtype": "custom",
-      "title": "Five troubling questions raised by Netanyahu's last-minute plans to strike Iran - analysis",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-919088",
-      "date": "2026-12-23T07:40:29+00:00",
-      "author": "BY MAJ.-GEN. (RES.) GIORA EILAND",
-      "summary": "Netanyahu appears to maintain that he consulted cabinet members before issuing the directive, but that is not how the process should work.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Opposition Leader Benjamin Netanyahu attends a plenum session at the Knesset, the Israeli parliament in Jerusalem, December 21, 2026.  (photo credit: CHAIM GOLDBERG/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2391,w_3586/751843\" title=\"Opposition Leader Benjamin Netanyahu attends a plenum session at the Knesset, the Israeli parliament in Jerusalem, December 21, 2026.  (photo credit: CHAIM GOLDBERG/FLASH90)\" /><br />Netanyahu appears to maintain that he consulted cabinet members before issuing the directive, but that is not how the process should work.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/defense-news/article-919088\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751843",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751843",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751843",
+      "title": "UN appoints Catherine Pollard as temporary caretaker after deadlock on Guterres replacement",
+      "url": "https://www.jpost.com/international/article-919189",
+      "date": "2026-12-23T20:55:45+00:00",
+      "author": "BY REUTERS",
+      "summary": "UN experts described Pollard as an astute, straight-talking administrator who has helped the organization cope with ​a liquidity crunch and who could keep it afloat until Guterres is replaced.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Guyanese diplomat Catherine Pollard speaks after being confirmed as interim UN Secretary General during a plenary meeting of the General Assembly at the United Nations headquarters in New York on December 23, 2026.  (photo credit: CHARLY TRIBALLEAU / AFP via Getty Images)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3131,w_4889/752071\" title=\"Guyanese diplomat Catherine Pollard speaks after being confirmed as interim UN Secretary General during a plenary meeting of the General Assembly at the United Nations headquarters in New York on December 23, 2026.  (photo credit: CHARLY TRIBALLEAU / AFP via Getty Images)\" /><br />UN experts described Pollard as an astute, straight-talking administrator who has helped the organization cope with ​a liquidity crunch and who could keep it afloat until Guterres is replaced.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/international/article-919189\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751843",
-          "id": "img-1f411a4cbf92"
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752071",
+          "id": "img-f314a6a948d4"
+        }
+      ]
+    },
+    {
+      "id": "d2df73286f75",
+      "type": "article",
+      "subtype": "custom",
+      "title": "Welcoming Jesus",
+      "url": "https://odb.org/2026/12/24/",
+      "date": "2026-12-24T00:00:00+00:00",
+      "author": "Lisa M. Samra",
+      "summary": "In a beautiful little book of poetry entitled Kneeling in Bethlehem, poet Ann Weems asks us to consider that each of our hearts “contains a Bethlehem,” the ancient little town in Israel where Joseph and his pregnant wife, Mary, went to take part in a census ordered by the Roman government. Mary gave",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Our Daily Bread</span>\n                </div>\n                <p>In a beautiful little book of poetry entitled Kneeling in Bethlehem, poet Ann Weems asks us to consider that each of our hearts “contains a Bethlehem,” the ancient little town in Israel where Joseph and his pregnant wife, Mary, went to take part in a census ordered by the Roman government. Mary gave birth to Jesus and “placed him in a manger, because there was no guest room available for them”</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://odb.org/2026/12/24/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
+      "smallThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
+      "largeThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
+      "commentsEnabled": false,
+      "categories": [
+        "Devotional"
+      ],
+      "images": [
+        {
+          "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
+          "id": "img-d2df73286f75"
         }
       ]
     },
@@ -237,30 +261,6 @@
         {
           "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
           "id": "img-7917a85e4056"
-        }
-      ]
-    },
-    {
-      "id": "a328db272461",
-      "type": "article",
-      "subtype": "custom",
-      "title": "Shared Joy in Christ",
-      "url": "https://odb.org/2026/12/22/",
-      "date": "2026-12-22T00:00:00+00:00",
-      "author": "Marvin Williams",
-      "summary": "Some people roll their eyes at neighbors who hang Christmas lights and play Christmas music weeks before Christmas day. One scientific study, however, found that early decorators communicate friendliness and a sense of community. Decorations often evoke nostalgic feelings of childhood joy, anchoring",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Our Daily Bread</span>\n                </div>\n                <p>Some people roll their eyes at neighbors who hang Christmas lights and play Christmas music weeks before Christmas day. One scientific study, however, found that early decorators communicate friendliness and a sense of community. Decorations often evoke nostalgic feelings of childhood joy, anchoring happiness during stressful times.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://odb.org/2026/12/22/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "smallThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "largeThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "commentsEnabled": false,
-      "categories": [
-        "Devotional"
-      ],
-      "images": [
-        {
-          "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-          "id": "img-a328db272461"
         }
       ]
     },
@@ -337,50 +337,50 @@
       ]
     },
     {
-      "id": "0f5d1a255750",
+      "id": "b64e34cb5eeb",
       "type": "article",
       "subtype": "custom",
-      "title": "Miami’s ‘Prayer Girl’ Is Getting Flown to the Fiesta Bowl",
-      "url": "https://relevantmagazine.com/culture/sports/miamis-prayer-girl-is-getting-flown-to-the-fiesta-bowl/",
-      "date": "2026-12-23T05:18:15+00:00",
+      "title": "Kevin Hart Says His Mom Hid Rent Checks in a Bible to Get Him to Read It",
+      "url": "https://relevantmagazine.com/culture/kevin-hart-says-his-mom-hid-rent-checks-in-a-bible-to-get-him-to-read-it/",
+      "date": "2026-12-23T17:20:35+00:00",
       "author": "RELEVANT Staff",
-      "summary": "The Miami Hurricanes’ College Football Playoff run has a new lucky charm, and she’s going to Arizona on someone else’s dime. Late in Saturday’s first-round game at Hard Rock Stadium, Texas Tech led Miami 20–17 with 1:06 left and the ball. Plenty of Miami fans had already headed for the exits. TNT’s",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Culture | Relevant Magazine</span>\n                </div>\n                <p>The Miami Hurricanes’ College Football Playoff run has a new lucky charm, and she’s going to Arizona on someone else’s dime.</p>\n<p>Late in Saturday’s first-round game at Hard Rock Stadium, Texas Tech led Miami 20–17 with 1:06 left and the ball. Plenty of Miami fans had already headed for the exits. TNT’s cameras found one who hadn’t. Then she closed her eyes and folded her hands.</p>\n<div class=\"embed-x\">\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">SLATER SCOOP: The praying Hurricanes fan is <a href=\"https://x.com/AbelleRoh?ref_src=twsrc%5Etfw\">@AbelleRoh</a>. </p>\n<p>She’s already been in contact with <a href=\"https://x.com/marlins_man?ref_src=twsrc%5Etfw\">@marlins_man</a> who has now offered to pay for her and a guest to travel to every Miami CFP game the rest of the way.</p>\n<p>Next stop: Arizona <img alt=\"🙏🏼\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f64f-1f3fc.png\" style=\"height: 1em;\" /> <a href=\"https://t.co/Z0tAT7Z25o\">pic.twitter.com/Z0tAT7Z25o</a></p>\n<p>&mdash; Andy Slater (@AndySlater) <a href=\"https://x.com/AndySlater/status/2135069074946416696?ref_src=twsrc%5Etfw\">December 21, 2026</a></p></blockquote>\n<p></div>\n<p>Moments later, on third-and-13, Texas Tech quarterback Thomas Castellanos lofted a pass down the left sideline that Miami defensive back JJ Dunnigan came down with. Miami quarterback Darian Mensah then went 72 yards in 51 seconds to set up Jake Weinberg’s game-tying 33-yard field goal with six seconds left. The Hurricanes won 35–33 in double overtime when Castellanos’ final two-point try fell incomplete.</p>\n<p>Hall of Famer Michael Irvin had a message on TNT’s postgame show for everyone who left early: “Yeah, you missed it. Don’t do that again.”</p>\n<p>By then, the clip had made the rounds, and fans had a name for her: “Prayer Girl.” Some called her the player of the game. “ND has Touchdown Jesus, now Miami has Hail Mary,” one fan posted.</p>\n<p>On Sunday, South Florida radio host Andy Slater identified her as Anabelle Rohman. She confirmed it herself on X with four words: “Hi, this is me!”</p>\n<p>By that point, Marlins Man was already involved. Laurence Leavy, the superfan known for turning up in prime seats at major sporting events in a bright orange Marlins jersey, had <a href=\"https://twitter.com/marlins_man/status/2134976565012234251\" rel=\"noopener\" target=\"_blank\">put out a call on X</a> asking Miami fans to help him find her so he could send her to the Fiesta Bowl “on my dime.”</p>\n<p>“No go fund me needed,” he wrote. “Like General Patton would say, she has the ear of The Lord.”</p>\n<p>According to Slater, Leavy has offered to pay for Rohman and a guest to travel to every Miami playoff game the rest of the way. The school sounded on board, too. “Should we send her to Arizona?” posted Robert Roselli, Miami’s associate athletic director for marketing.</p>\n<p>Leavy, for his part, is staying home. “I’m not even going. BTW. Im 70 Lol,” he wrote.</p>\n<p>Miami plays undefeated No. 2 Utah in the Fiesta Bowl on Dec. 30 in Glendale, Arizona. Rohman plans to be in the stands. Hands folded, presumably.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://relevantmagazine.com/culture/sports/miamis-prayer-girl-is-getting-flown-to-the-fiesta-bowl/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://relevantmagazine.com/wp-content/uploads/2026/12/miamipray.jpg",
-      "smallThumbnail": "https://relevantmagazine.com/wp-content/uploads/2026/12/miamipray.jpg",
-      "largeThumbnail": "https://relevantmagazine.com/wp-content/uploads/2026/12/miamipray.jpg",
+      "summary": "When Kevin Hart was broke and about to lose his apartment, his mom agreed to help. She just had one condition, and she wouldn’t budge on it. Hart told the story recently on The Graham Norton Show, sitting next to his Jumanji: Open World co-stars Dwayne Johnson and Jack Black ahead of the movie’s Chr",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Culture | Relevant Magazine</span>\n                </div>\n                <p>When Kevin Hart was broke and about to lose his apartment, his mom agreed to help. She just had one condition, and she wouldn’t budge on it.</p>\n<p>Hart <a href=\"https://www.youtube.com/watch?v=yr4GNfsVdfk\" rel=\"noopener\" target=\"_blank\">told the story recently</a> on <em>The Graham Norton Show</em>, sitting next to his <em>Jumanji: Open World</em> co-stars Dwayne Johnson and Jack Black ahead of the movie’s Christmas Day release. His late mother, Nancy Hart, was “very, very religious,” he said, and “my mom’s big thing was me reading the Bible.”</p>\n<p></p>\n<p>That became a problem once he moved out. “When I was old enough to be out of the house, I ran into some financial struggles,” Hart said. “And my mom, she was like, ‘Look, I’ll help you, but I’m not doing it until you read your Bible.’”</p>\n<p>“You know, I’m 18 years old, so I’m lying,” he said. “I’m like, ‘Yeah, Mom, look, I’m reading the Bible, but I really need money. Like, I can’t pay the rent, they’re gonna kick me out.’”</p>\n<p>Her answer stayed the same: “Well, read the Bible and come talk to me.”</p>\n<p>Hart kept pushing, warning her that the people coming to evict him “may be here sooner.” She didn’t move. “When you read your Bible, talk to me,” she told him.</p>\n<p>Then one night, alone in his place, he gave in. “Let me just open this Bible and read it so I can at least tell my mom the truth,” he remembered thinking. “And when I opened the Bible to go read it, a bunch of checks came out to cover my year for the rent.”</p>\n<p>“So she basically put checks in the Bible that she gifted me,” Hart said, “and I would have never known if I didn’t open the Bible.”</p>\n<p>Nancy Hart died of ovarian cancer in 2007, and her son has told the story before, including on Michelle Obama’s <em>IMO</em> podcast this summer.</p>\n<p>She covered a full year of rent. She just made him open the Book first.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://relevantmagazine.com/culture/kevin-hart-says-his-mom-hid-rent-checks-in-a-bible-to-get-him-to-read-it/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://relevantmagazine.com/wp-content/uploads/2026/12/kevinhart.jpg",
+      "smallThumbnail": "https://relevantmagazine.com/wp-content/uploads/2026/12/kevinhart.jpg",
+      "largeThumbnail": "https://relevantmagazine.com/wp-content/uploads/2026/12/kevinhart.jpg",
       "commentsEnabled": false,
       "categories": [
         "Culture"
       ],
       "images": [
         {
-          "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/miamipray.jpg",
-          "id": "img-0f5d1a255750"
+          "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/kevinhart.jpg",
+          "id": "img-b64e34cb5eeb"
         }
       ]
     },
     {
-      "id": "5f5bd431fb07",
+      "id": "185848cd116f",
       "type": "article",
       "subtype": "custom",
-      "title": "‘I Find That Creepy’—’Narnia’ Director Greta Gerwig’s Past Comments About Jesus Christ as Lord and Savior Resurface",
-      "url": "https://churchleaders.com/news/2227104-i-find-that-creepy-narnia-director-greta-gerwigs-past-comments-about-jesus-christ-as-lord-and-savior-resurface.html",
-      "date": "2026-12-22T21:41:01+00:00",
+      "title": "These 20 Sermons Garnered Nearly 24 Million YouTube Views in 2026",
+      "url": "https://churchleaders.com/news/2227141-youtube-sermons-william-federer-philip-anthony-mitchell-steven-furtick-ray-comfort-jack-hibbs.html",
+      "date": "2026-12-23T22:36:57+00:00",
       "author": "Jesse T. Jackson",
-      "summary": "“I was raised a Unitarian Universalist, even though I went to Catholic school,” Greta Gerwig said.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Leadership | Church Leaders</span>\n                </div>\n                <p><img alt=\"Greta Gerwig\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"461\" src=\"https://cdn.churchleaders.com/wp-content/uploads/2026/12/greta-g.jpg\" width=\"691\" /></p>“I was raised a Unitarian Universalist, even though I went to Catholic school,” Greta Gerwig said.\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://churchleaders.com/news/2227104-i-find-that-creepy-narnia-director-greta-gerwigs-past-comments-about-jesus-christ-as-lord-and-savior-resurface.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/greta-g.jpg",
-      "smallThumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/greta-g.jpg",
-      "largeThumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/greta-g.jpg",
+      "summary": "The 20 YouTube sermons featured on ChurchLeaders' list collectively garnered nearly 24 million views on YouTube in 2026.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Leadership | Church Leaders</span>\n                </div>\n                <p><img alt=\"YouTube Sermons William Federer Philip Anthony Mitchell Steven Furtick\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"461\" src=\"https://cdn.churchleaders.com/wp-content/uploads/2026/12/youtube-sermons.jpg\" width=\"691\" /></p>The 20 YouTube sermons featured on ChurchLeaders' list collectively garnered nearly 24 million views on YouTube in 2026.\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://churchleaders.com/news/2227141-youtube-sermons-william-federer-philip-anthony-mitchell-steven-furtick-ray-comfort-jack-hibbs.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/youtube-sermons.jpg",
+      "smallThumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/youtube-sermons.jpg",
+      "largeThumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/youtube-sermons.jpg",
       "commentsEnabled": false,
       "categories": [
         "Leadership"
       ],
       "images": [
         {
-          "url": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/greta-g.jpg",
-          "id": "img-5f5bd431fb07"
+          "url": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/youtube-sermons.jpg",
+          "id": "img-185848cd116f"
         }
       ]
     },
@@ -505,6 +505,30 @@
       ]
     },
     {
+      "id": "63c4592f48cc",
+      "type": "article",
+      "subtype": "custom",
+      "title": "Alvin Plantinga’s Enduring Legacy in Christian Philosophy",
+      "url": "https://www.wordonfire.org/articles/alvin-plantingas-enduring-legacy-in-christian-philosophy/",
+      "date": "2026-12-23T15:43:38+00:00",
+      "author": "Justin Kalan",
+      "summary": "Justin Kalan\n\nMay Alvin Plantinga rest in peace and may the work being done in Christian philosophy that he inspired continue for many years to come.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Catholic Teaching | Word on Fire</span>\n                </div>\n                <p><a href=\"https://www.wordonfire.org/author/justin-kalan/\">Justin Kalan</a></p>\n<figure><img alt=\"Alvin Plantinga\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/23104149/BAL_7315291-scaled-e1798040586480-582x360.jpg\" style=\"margin-bottom: 15px;\" width=\"582\" /></figure>\n<p></p>\n\n\n\n<p class=\"has-drop-cap\">Alvin Plantinga, one of the most famous Christian philosophers from the last fifty years, died yesterday at the age of ninety-four. Plantinga authored a substantial quantity of books, articles, and essays, covering a wide range of philosophical topics. While his influence was great in many areas, what I want to highlight here in honor of Plantinga are three areas where his work can aid those interested in the Christian faith today.</p>\n\n\n\n<p></p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-the-ontological-argument\">The Ontological Argument</h2>\n\n\n\n<p></p>\n\n\n\n<p>Anselm’s ontological argument for God’s existence, which argues from the very possibility of God’s existence to God’s actual existence, has been controversial from the moment he published it in his <em><a href=\"https://www.goodreads.com/en/book/show/1240353.Proslogion\" rel=\"noreferrer noopener\" target=\"_blank\">Proslogion</a></em>. While his and other “ontological” arguments such as René Descartes’s argument have been offered throughout the centuries, in recent times, it is Alvin Plantinga’s version of this famous piece of natural theology that has garnered much attention. Without delving into all the specifics, Plantinga’s argument uses twentieth-century developments in modal logic—that is, the logic regarding what is necessary, possible, or impossible. Plantinga’s argument holds that if it is true that a maximally great being, one who is omniscient, omnipotent, etc. possibly exists, then such a being actually exists. While some dismiss the argument, it has more than a few defenders, including <a href=\"https://www.wordonfire.org/videos/wordonfire-show/episode113/\">William Lane Craig</a>, perhaps the foremost Christian apologist in the last half-century. Indeed, even Michael Knowles, the Catholic political commentator has <a href=\"https://www.catholic.com/video/how-do-we-make-america-catholic-w-michaelknowles\">noted</a> that it was Plantinga’s ontological argument that helped him come out of the atheism of his younger years. </p>\n\n\n\n                    \n<section class=\"in-article-featured in-article-featured in-article-featured-block_b2a5a0eb31650cb0bc36aa237681700b in-article-featured-block_b2a5a0eb31650cb0bc36aa237681700b liturgy-of-the-hours-2e\" id=\"in-article-featured-block_b2a5a0eb31650cb0bc36aa237681700b\">\n\n    \n    <div class=\"in-article-featured-content \">\n\n                    \n            <a href=\"https://www.liturgyofthehours.com/\">\n                <div class=\"in-article-featured-image\">\n                    <img alt=\"Liturgy of the Hours 2nd Edition\" class=\"attachment-thumbnail size-thumbnail\" height=\"180\" src=\"https://woforgmedia.wordonfire.org/wp-content/uploads/2026/07/01100725/LOTH-2E-6535-Digital-270x180.jpg\" width=\"270\" />                </div>\n            </a>\n        \n        <div class=\"in-article-featured-other-content with-image\">\n                            \n                                            <div class=\"featured-title sp-pb-xs-e\">\n                            Word on Fire&#8217;s Liturgy of the Hours is Here!                        </div>\n                    \n                    \n                    \n                    \n                    \n                \n                    \n                    \n                                            <a class=\"featured-cta-button cta-button liturgy-of-the-hours-2e \" href=\"https://www.liturgyofthehours.com/\" id=\"liturgy-of-the-hours-2e\">\n                            Order Your Set Today                        </a>\n                    \n                    \n                    \n                                    </div>\n    </div>\n</section>\n            \n\n\n\n<p>Whether one agrees with Plantinga’s version of Anselm’s argument or not, Plantinga’s work here shows forth the best of what Christian philosophy should be. Taking up great insights and arguments from the tradition, and applying the best of contemporary knowledge to them in order to bring the faith to a modern world.&nbsp;</p>\n\n\n\n<p></p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-molinism-and-the-free-will-defense\">Molinism and the Free-Will Defense</h2>\n\n\n\n<p></p>\n\n\n\n<p>While Plantinga was well aware of Anselm and his argument, at times, Plantinga reinvented interesting ideas from the past before discovering them in their original form. Such is the case for his use of middle knowledge, a doctrine first conceived by the sixteenth-century Jesuit Luis de Molina. Plantinga, in his 1977 book <em><a href=\"https://www.amazon.com/dp/0802817319\" rel=\"noreferrer noopener\" target=\"_blank\">God, Freedom, and Evil</a></em>, argues that the argument from evil, which posits that there is an incompatibility between God’s existence and the evil in the world, is unsound. Plantinga argues that prior to God creating the world, truths exists about what free creatures would do were they placed in this or that circumstance that limit which worlds God can bring about. Once published, it was brought to Plantinga’s attention that his ideas were quite similar to Molina’s. Plantinga’s book then served to revive Molinist thought among both Protestants and Catholics as fellow philosophers and theologians such as William Lane Craig, Alfred Freddoso, Thomas Flint, Kirk MacGregor, among others, have explored and defended versions of Molina’s controversial and interesting doctrines. Craig has gone so far as to say that Molina’s doctrine of middle knowledge is “one of the most fruitful theological ideas ever conceived.” We might modify that to “twice conceived,” given Plantinga’s work.</p>\n\n\n\n<p></p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-evolutionary-argument-against-naturalism\">Evolutionary Argument Against Naturalism</h2>\n\n\n\n<p></p>\n\n\n\n<p>Third, one of Plantinga’s most famous arguments was his evolutionary argument against naturalism. The gist of the argument is that if naturalism—the thesis that only the natural world and nothing outside it exists—is true, then given the fact that evolution selects behaviors on their survival value, human beliefs, themselves the result of the evolutionary process, are unlikely to track the truth and are far more likely to simply be whatever has been most conducive to survival in the course of human evolution. Thus, if one is a naturalist, one cannot rationally affirm naturalism since one would have to view all one’s beliefs with extreme skepticism. Plantinga’s argument, while not proving theism, does strike a major blow at the naturalistic worldview so common among intelligentsia today. For more on this argument, see Plantinga’s book <a href=\"https://academic.oup.com/book/5857?login=false\" rel=\"noreferrer noopener\" target=\"_blank\"><em>Where the Conflict Really Lies</em></a>.</p>\n\n\n\n<figure class=\"wp-block-pullquote alignwide\"><blockquote><p>Plantinga had a massive influence on Christian philosophy in the English speaking world in the last fifty years.</p></blockquote></figure>\n\n\n\n<p></p>\n\n\n\n<h2 class=\"wp-block-heading\" id=\"h-plantinga-s-lasting-influence\">Plantinga’s Lasting Influence</h2>\n\n\n\n<p></p>\n\n\n\n<p>With these individual cases aside, Plantinga had a massive influence on Christian philosophy in the English speaking world in the last fifty years. When he published his 1967 book <em><a href=\"https://www.amazon.com/dp/0801403383\" rel=\"noreferrer noopener\" target=\"_blank\">God and Other Minds</a></em>, robust defenses of theism were scarce among academic philosophers. William Lane Craig <a href=\"https://www.reasonablefaith.org/writings/popular-writings/existence-nature-of-god/the-resurrection-of-theism/?rf_hl=The%20Resurrection%20of%20Theism\" rel=\"noreferrer noopener\" target=\"_blank\">describes</a> the influence Plantinga’s book had:</p>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p>The secularization of mainstream academia began to quickly unravel upon the publication of Plantinga’s influential book, <em><strong>God and Other Minds</strong></em>, in 1967. It became apparent to the philosophical profession that this book displayed that realist theists were not outmatched by naturalists in terms of the most valued standards of analytic philosophy: conceptual precision, rigor of argumentation, technical erudition, and an in-depth defense of an original world-view. This book, followed seven years later by Plantinga’s even more impressive book, <em><strong>The Nature of Necessity</strong></em>, made it manifest that a realist theist was writing at the highest qualitative level of analytic philosophy, on the same playing field as Carnap, Russell, Moore, Grünbaum, and other naturalists.</p>\n</blockquote>\n\n\n\n<p>Since then, there has been a resurgence of Christian thought in academic philosophy. The emergent field of philosophy of religion is now dominated by theists with almost three-quarters of them identifying as such according to the latest <a href=\"https://philpapers.org/surveys/results.pl?affil=Target+faculty&amp;areas0=22&amp;areas_max=1&amp;grain=coarse\" rel=\"noreferrer noopener\" target=\"_blank\">survey</a>.&nbsp;</p>\n\n\n\n<p>It was fitting that this year, the year of Plantinga’s death, American Catholic Philosophical Quarterly published an article by Frank Beckwith entitled “<a href=\"https://search.brave.com/go/v1#AQJG5LybP-4kaysm6AH4dEjQWO2_P6E8BgLqLNv7gDuUtTiIOva8vSLIPZ-yXTo727eF0EfqBB-iXs6JtequPrqJlyL0FdiCD-vWpdU5M9vq014EAOGXuc5liwBUZ81How3tqoiZgVLIxVfotDVU_t9FE_BjtE7RG8ROcsnfI4tZMGBn5EypOo8y_B46TQ_9WKnw3PTuAV1JbOnbjSj1PBOtDZ45LJBymztGzKW3Vi62Ff6H9hxUIvNdk6Udmodocne_nyqt4OqgfGYoPvrYAlCgGsFQaXo85ahB_E_pc5EbkhUkDW3oVACxA2aCLIgQE4csv3QL\" rel=\"noreferrer noopener\" target=\"_blank\">Advice to Catholic Philosophers</a>,” which explicitly took its inspiration and structure from Alvin Plantinga’s 1984 article, “<a href=\"https://dhspriory.org/kenny/PhilTexts/Plantinga/ChristianPhilosophers.htm\" rel=\"noreferrer noopener\" target=\"_blank\">Advice to Christian Philosophers</a>.” What both Plantinga and Beckwith would agree on is that philosophy is no mere game about words or concepts but aims at knowing the deepest truths, truths which affect the state of our souls. May Alvin Plantinga rest in peace, and may the work being done in Christian philosophy that he inspired continue for many years to come. </p>\n\n\n\n<p></p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.wordonfire.org/articles/alvin-plantingas-enduring-legacy-in-christian-philosophy/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/23104149/BAL_7315291-scaled-e1798040586480.jpg",
+      "smallThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/23104149/BAL_7315291-scaled-e1798040586480.jpg",
+      "largeThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/23104149/BAL_7315291-scaled-e1798040586480.jpg",
+      "commentsEnabled": false,
+      "categories": [
+        "Catholic Teaching"
+      ],
+      "images": [
+        {
+          "url": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/23104149/BAL_7315291-scaled-e1798040586480.jpg",
+          "id": "img-63c4592f48cc"
+        }
+      ]
+    },
+    {
       "id": "74006d439248",
       "type": "article",
       "subtype": "custom",
@@ -525,30 +549,6 @@
         {
           "url": "https://woforgmedia.wordonfire.org/wp-content/uploads/2026/12/17074416/tommy-shelby-and-jared-harris-scaled.jpg",
           "id": "img-74006d439248"
-        }
-      ]
-    },
-    {
-      "id": "c9937123204e",
-      "type": "article",
-      "subtype": "custom",
-      "title": "Grinding Grain, Closing Doors, and Being Human",
-      "url": "https://www.wordonfire.org/articles/grinding-grain-closing-doors-and-being-human/",
-      "date": "2026-12-23T10:00:00+00:00",
-      "author": "Abby Strelow",
-      "summary": "Abby Strelow\n\nAs large-scale technology rapidly replaces human labor in nearly every sector, the dignity of work and its value in human life are being forgotten.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Catholic Teaching | Word on Fire</span>\n                </div>\n                <p><a href=\"https://www.wordonfire.org/author/abby-strelow/\">Abby Strelow</a></p>\n<figure><img alt=\"bread making\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://woforgmedia.wordonfire.org/wp-content/uploads/2025/01/31154413/Bread-making-640x360.png\" style=\"margin-bottom: 15px;\" width=\"640\" /></figure>\n<p></p>\n\n\n\n<p></p>\n\n\n\n<h4 class=\"wp-block-heading has-text-align-center\" id=\"h-the-college-beat-article-xxiv\" style=\"font-size: 33px;\">The College Beat: ARTICLE XXIV</h4>\n\n\n\n<h2 class=\"wp-block-heading has-text-align-center\" id=\"h-\">. . .</h2>\n\n\n\n<p></p>\n\n\n\n<p class=\"has-drop-cap\">One of my favorite “fun facts” to pull out in an icebreaker discussion is that my family grinds our own grain. I enjoy watching strangers’ reactions as they immediately picture my mother in a bonnet and apron, grinding away with an old-fashioned wooden bowl and pestle. Unfortunately for the shock value of my statement, however, I then have to explain that while we do indeed grind our own wheat berries (the flour retains many more nutrients that way!), we do so with an electric mill. </p>\n\n\n\n<p>Although we don’t run a Laura Ingalls-style homestead, my family believes there is something both literally and figuratively lost in the factory process that turns a field of grain into a neat package of flour. Not only is the product of the process lower quality than if it had been made fresh on a smaller scale, but the entire process of “farm-to-table” food growth is consigned to large machines and hidden from human hands and eyes. There is something enchantingly human about grains of wheat becoming bread for our sustenance, something that we lose when we cease to be involved in the process. Grinding our own grain is my family’s small way of trying to reinvolve ourselves in the humanity of growth and nourishment. </p>\n\n\n\n<p>But the loss of human involvement in basic processes isn’t limited to agriculture. As large-scale technology rapidly replaces human labor in nearly every sector, the dignity of work and its value in human life are being forgotten.</p>\n\n\n\n<p>Technology, according to the encyclopedia definition, is simply “the practical application of scientific knowledge to the practical aims of human life.” It has existed as long as humans have worked because the difficulty of daily survival has historically made inventions and technologies fundamentally necessary to simply surviving. Chisels, wheels, pencils, and artificial intelligence are all kinds of technology, and they are usually morally neutral tools that can be used to assist in human tasks, making them easier, safer, or more efficient. </p>\n\n\n\n<figure class=\"wp-block-pullquote alignwide\"><blockquote><p>Grinding our own grain is my family’s small way of trying to reinvolve ourselves in the humanity of growth and nourishment. </p></blockquote></figure>\n\n\n\n<p>It is worth pointing out that Catholics are not called to fear technology or reject it. In fact, we have a call to engage responsibly—and even quickly—with the development of new technologies, figuring out how to order them towards human flourishing. But we are also called in a unique way, as the defenders of man as <em>imago Dei</em>, to warn against technologies that seek to eliminate human labor altogether, because of the fundamental value that we believe labor has. </p>\n\n\n\n<p>Many people, even Catholics, view labor as a historically necessary evil. I recently spoke with a man who earnestly argued that Christians have an ethical responsibility to use technology for the elimination of everyday work. He described a world where technology could free man from toiling after his daily bread, finally allowing him the time and freedom to fulfill his “God-given purpose.” If toiling for our daily bread is simply a hindrance to fulfilling our purposes, then it certainly makes sense to want to eliminate labor as quickly as possible. </p>\n\n\n\n<p>Yet Pope Leo XIV’s encyclical <em><a href=\"https://www.wordonfire.org/articles/pope-leo-xivs-first-encyclical-an-overview-of-magnifica-humanitas/\">Magnifica Humanitas</a> </em>provides an alternate vision for the place of work in human life. In an excellent articulation of Catholic social teaching, the pope writes that “work is not simply an instrument; it expresses and enhances the dignity of our lives.” The Benedictine tradition of <em>Ora et labora</em> (“prayer and work”) provides a helpful illustration of this mentality, showing us a rhythm of life that <em>includes </em>labor as an essential part of the good life and man’s response to God, not merely as a necessary task to be completed before “real life” can be lived. </p>\n\n\n\n<p>What exactly is it about our daily toil that holds such value, such humanity? The Catholic Church has long advocated for the intrinsic dignity of labor as a participation in God’s creative action, a means of achieving the common good, a teacher of redemptive suffering, and a way of encountering reality. Philosopher and mystic Simone Weil <a href=\"https://archive.org/stream/Weil1951FormsOfTheImplicitLoveOfGod/Weil%20-%201951%20-%20Forms%20of%20the%20Implicit%20Love%20of%20God_djvu.txt\" rel=\"noreferrer noopener\" target=\"_blank\">wrote</a> that “physical work is a specific contact with the beauty of the world. . . . He who is aching in every limb, worn out by the effort of a day of work, that is to say a day when he has been subject to matter, bears the reality of the universe in his flesh like a thorn.” Does this mean work is painful? Absolutely. But it also puts us in touch with the beautiful, grace-filled reality of our humanity in a way that technology cannot. </p>\n\n\n\n                    \n<section class=\"in-article-featured in-article-featured in-article-featured-block_609150fc6f4e6ec51b1d427c803db4d0 in-article-featured-block_609150fc6f4e6ec51b1d427c803db4d0 liturgy-of-the-hours-2e\" id=\"in-article-featured-block_609150fc6f4e6ec51b1d427c803db4d0\">\n\n    \n    <div class=\"in-article-featured-content \">\n\n                    \n            <a href=\"https://www.liturgyofthehours.com/\">\n                <div class=\"in-article-featured-image\">\n                    <img alt=\"Liturgy of the Hours 2nd Edition\" class=\"attachment-thumbnail size-thumbnail\" height=\"180\" src=\"https://woforgmedia.wordonfire.org/wp-content/uploads/2026/07/01100725/LOTH-2E-6535-Digital-270x180.jpg\" width=\"270\" />                </div>\n            </a>\n        \n        <div class=\"in-article-featured-other-content with-image\">\n                            \n                                            <div class=\"featured-title sp-pb-xs-e\">\n                            Word on Fire&#8217;s Liturgy of the Hours is Here!                        </div>\n                    \n                    \n                    \n                    \n                    \n                \n                    \n                    \n                                            <a class=\"featured-cta-button cta-button liturgy-of-the-hours-2e \" href=\"https://www.liturgyofthehours.com/\" id=\"liturgy-of-the-hours-2e\">\n                            Order Your Set Today                        </a>\n                    \n                    \n                    \n                                    </div>\n    </div>\n</section>\n            \n\n\n\n<p>As G. K. Chesterton pointed out in <em><a href=\"https://www.amazon.com/dp/0971489408\" rel=\"noreferrer noopener\" target=\"_blank\">The Outline of Sanity</a></em>, there are certainly many kinds of modern labor that do not honor reality or the dignity of humanity, whether it be the mindless factory assembly lines of capitalism or the equally faceless fruitlessness of communism. Yet the answer to the many injustices that confront the modern laborer, from inhumane working conditions to mindless wage slavery, is not to eliminate work completely. Instead of trying to work less, using technology as a mere tool to replace the person, we should be trying to reclaim the dignity and beauty of what makes labor human: the slowness, struggle, and even suffering of real work that eventually blossoms into fruit. The harvest of such labor may be physical sustenance, but it will surely also be the growth of endurance, love, and hope in the ultimate reward of the laborer, the eternal wedding banquet of the resurrection.</p>\n\n\n\n<p>The modern explosion of technological advancements—particularly in the largely unrestrained development of AI—does not, therefore, immediately call for a retreat into Luddism or a rejection of technology for its own sake. It does, however, merit a grave evaluation of what humans are actually trying to accomplish with technology. Pope Leo XIV warns against ways in which developing technology is forcing workers to become more and more like machines rather than being “designed to support those who work.” And when we find that technology has ceased to preserve humanity and instead is trying to replace it, it has become our enemy. </p>\n\n\n\n<figure class=\"wp-block-pullquote alignwide\"><blockquote><p>What if we trained ourselves day by day in the art of closing doors? </p></blockquote></figure>\n\n\n\n<p>The preservation of human labor in our own lives requires careful personal discernment but is really quite simple. Instead of trying to be productive, we must be fruitful—embracing both the process and the result of our work—while discerning which technologies are useful and which have harms that outweigh the benefits. We should relearn how to work well, engaging in our tasks with deliberation and gentleness, even when they are difficult or feel mundane. </p>\n\n\n\n<p>The novel <em><a href=\"https://www.amazon.com/dp/1476734240\" rel=\"noreferrer noopener\" target=\"_blank\">The Awakening of Miss Prim</a> </em>tells the story of an uptight librarian who finds herself in a small Catholic community in France and struggles to adjust to their way of life. At the end of the novel, a wise monk offers her advice. He reflects, “As novices, Carthusians are taught to turn around and close doors without pushing them or letting them swing shut . . . so that they learn not to rush, to do one thing after another. So as to train them in restraint, patience, silence, and mindfulness in every gesture.” After reading the book, I tried for about a day to close doors gently and intentionally—a task I thought would be easy. I ceased trying after one day. Not only was it difficult to remember, but I found the effort strangely frustrating; I justified my hurried door slamming because of the urgency and importance I ascribed to the various tasks for which I was entering or exiting. Although recognizing the arrogance of my own impatience, I told myself that I was simply too busy and my errands were simply too pressing to waste my time closing doors well. </p>\n\n\n\n<p>Yet since my brief experiment, I have wondered: What if the frantically technological, frenziedly productive society in which we live were instead a space in which we could do small actions with greater intentionality, deliberation, and gentleness because of the value of the work and our own humanity? What if we trained ourselves day by day in the art of closing doors? </p>\n\n\n\n<p>For my family, the process of grinding grain for bread is an intentional way of grounding us in the reality of the work that goes into our communal meal. My mom’s homemade bread brings us around the dinner table each night to share good food, conversation, and the fruit of her loving labor. And while of course not everyone is called to eschew store-bought loaves and buy a wheat grinder, all of us <em>are </em>obligated to carefully consider the areas of our lives in which we might be invited to leave behind the easier, faster, more efficient way of accomplishment that technology offers, for a more human approach: an approach that favors quality, creativity, attention, and even, perhaps, the chance to enjoy a good loaf of homemade bread.</p>\n\n\n\n<p></p>\n\n\n\n<h3 class=\"wp-block-heading has-text-align-right\" id=\"h-more-from-the-college-beat\">. . . <a href=\"https://www.wordonfire.org/topics/the-college-beat/\">More from <em>The College Beat >></em></a></h3>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.wordonfire.org/articles/grinding-grain-closing-doors-and-being-human/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2025/01/31154413/Bread-making-1280x720.png",
-      "smallThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2025/01/31154413/Bread-making-1280x720.png",
-      "largeThumbnail": "https://woforgmedia.wordonfire.org/wp-content/uploads/2025/01/31154413/Bread-making-1280x720.png",
-      "commentsEnabled": false,
-      "categories": [
-        "Catholic Teaching"
-      ],
-      "images": [
-        {
-          "url": "https://woforgmedia.wordonfire.org/wp-content/uploads/2025/01/31154413/Bread-making-1280x720.png",
-          "id": "img-c9937123204e"
         }
       ]
     },
@@ -577,50 +577,50 @@
       ]
     },
     {
-      "id": "9f6cfb9033f0",
+      "id": "f3a807adcbb0",
       "type": "article",
       "subtype": "custom",
-      "title": "✝ Satanic Trends the Church Is Secretly Accepting",
-      "url": "https://www.youtube.com/shorts/jTI27IPaIOg",
-      "date": "2026-12-23T14:35:26.463480+00:00",
+      "title": "✝ The Man Who Sought Jesus at Night… and What Happened Next",
+      "url": "https://www.youtube.com/shorts/JqjDa4hBeBM",
+      "date": "2026-12-24T01:04:24.193983+00:00",
       "author": "Truth Is Calling",
-      "summary": "Watch this YouTube Short from Truth Is Calling: Satanic Trends the Church Is Secretly Accepting",
-      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>Satanic Trends the Church Is Secretly Accepting</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/jTI27IPaIOg\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/jTI27IPaIOg\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
-      "thumbnail": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
-      "smallThumbnail": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
-      "largeThumbnail": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
+      "summary": "Watch this YouTube Short from Truth Is Calling: The Man Who Sought Jesus at Night… and What Happened Next",
+      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>The Man Who Sought Jesus at Night… and What Happened Next</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/JqjDa4hBeBM\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/JqjDa4hBeBM\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
+      "thumbnail": "https://img.youtube.com/vi/JqjDa4hBeBM/maxresdefault.jpg",
+      "smallThumbnail": "https://img.youtube.com/vi/JqjDa4hBeBM/maxresdefault.jpg",
+      "largeThumbnail": "https://img.youtube.com/vi/JqjDa4hBeBM/maxresdefault.jpg",
       "commentsEnabled": false,
       "categories": [
         "Your Shorts"
       ],
       "images": [
         {
-          "url": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
-          "id": "img-9f6cfb9033f0"
+          "url": "https://img.youtube.com/vi/JqjDa4hBeBM/maxresdefault.jpg",
+          "id": "img-f3a807adcbb0"
         }
       ]
     },
     {
-      "id": "65cade3f192e",
+      "id": "8186e6894d6b",
       "type": "article",
       "subtype": "custom",
-      "title": "✝ The Day the Carpenter Walked Away | Why Jesus Left Everything Behind",
-      "url": "https://www.youtube.com/shorts/Ryn4WEJ7WRw",
-      "date": "2026-12-23T14:35:26.463499+00:00",
+      "title": "✝ The Scarlet Worm Prophecy | Psalm 22, the Cross, and the Hidden Gospel in Creation #history #bible",
+      "url": "https://www.youtube.com/shorts/eNLq1dOIZqs",
+      "date": "2026-12-24T01:04:24.194005+00:00",
       "author": "Truth Is Calling",
-      "summary": "Watch this YouTube Short from Truth Is Calling: The Day the Carpenter Walked Away | Why Jesus Left Everything Behind",
-      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>The Day the Carpenter Walked Away | Why Jesus Left Everything Behind</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/Ryn4WEJ7WRw\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/Ryn4WEJ7WRw\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
-      "thumbnail": "https://img.youtube.com/vi/Ryn4WEJ7WRw/maxresdefault.jpg",
-      "smallThumbnail": "https://img.youtube.com/vi/Ryn4WEJ7WRw/maxresdefault.jpg",
-      "largeThumbnail": "https://img.youtube.com/vi/Ryn4WEJ7WRw/maxresdefault.jpg",
+      "summary": "Watch this YouTube Short from Truth Is Calling: The Scarlet Worm Prophecy | Psalm 22, the Cross, and the Hidden Gospel in Creation #history #bible",
+      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>The Scarlet Worm Prophecy | Psalm 22, the Cross, and the Hidden Gospel in Creation #history #bible</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/eNLq1dOIZqs\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/eNLq1dOIZqs\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
+      "thumbnail": "https://img.youtube.com/vi/eNLq1dOIZqs/maxresdefault.jpg",
+      "smallThumbnail": "https://img.youtube.com/vi/eNLq1dOIZqs/maxresdefault.jpg",
+      "largeThumbnail": "https://img.youtube.com/vi/eNLq1dOIZqs/maxresdefault.jpg",
       "commentsEnabled": false,
       "categories": [
         "Your Shorts"
       ],
       "images": [
         {
-          "url": "https://img.youtube.com/vi/Ryn4WEJ7WRw/maxresdefault.jpg",
-          "id": "img-65cade3f192e"
+          "url": "https://img.youtube.com/vi/eNLq1dOIZqs/maxresdefault.jpg",
+          "id": "img-8186e6894d6b"
         }
       ]
     }
