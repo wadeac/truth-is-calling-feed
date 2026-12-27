@@ -145,74 +145,98 @@
       ]
     },
     {
-      "id": "19a202181b38",
+      "id": "28aace84429c",
       "type": "article",
       "subtype": "custom",
-      "title": "Tel Aviv braces for renewed right-wing protests after week of riots, threats against politicians",
+      "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-919420",
+      "date": "2026-12-26T20:07:25+00:00",
+      "author": "BY YONAH JEREMY BOB AND AMICHAI STEIN",
+      "summary": "An Israeli official told the Post that the United States was notified of the mission in advance, but that the IDF did not request permission for the strike.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Hezbollah Chief of Staff Bilal Abu Issa. (photo credit: SECTION 27A COPYRIGHT ACT)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_383,w_624/752435\" title=\"Hezbollah Chief of Staff Bilal Abu Issa. (photo credit: SECTION 27A COPYRIGHT ACT)\" /><br />An Israeli official told the Post that the United States was notified of the mission in advance, but that the IDF did not request permission for the strike.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/defense-news/article-919420\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752435",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752435",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752435",
+      "commentsEnabled": false,
+      "categories": [
+        "Israel & Middle East"
+      ],
+      "images": [
+        {
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752435",
+          "id": "img-28aace84429c"
+        }
+      ]
+    },
+    {
+      "id": "6304b300742f",
+      "type": "article",
+      "subtype": "custom",
+      "title": "WATCH: Rioters breach police barricades in Tel Aviv, Jerusalem as protests against gov't grow",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
       "date": "2026-12-26T06:25:46+00:00",
       "author": "BY YANIR YAGNA AND AMIR BOHBOT AND WALLA",
-      "summary": "Protests against Eisenkot's government will resume on Saturday after a week of violent clashes, death threats against MKs, and attacks on Arab Israelis.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"A right-wing activist shouts slogans through a megaphone as others wave national flags and hold placards during a protest against Prime Minister Gadi Eisenkot\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3237,w_4855/752423\" /><br />Protests against Eisenkot's government will resume on Saturday after a week of violent clashes, death threats against MKs, and attacks on Arab Israelis.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752423",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752423",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752423",
+      "summary": "Eisenkot accuses critics of spreading lies to inflame the Israeli public • The police reported that so far 31 police officers have been injured and at least 29 rioters have been arrested.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"An Israeli police officer wearing protective gear stands guard during a right-wing demonstration against the newly formed government led by Prime Minister Gadi Eisenkot and its reliance on the support of Arab parties, on the Ayalon Highway in Tel Aviv, December 26, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752431\" title=\"An Israeli police officer wearing protective gear stands guard during a right-wing demonstration against the newly formed government led by Prime Minister Gadi Eisenkot and its reliance on the support of Arab parties, on the Ayalon Highway in Tel Aviv, December 26, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)\" /><br />Eisenkot accuses critics of spreading lies to inflame the Israeli public • The police reported that so far 31 police officers have been injured and at least 29 rioters have been arrested.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752423",
-          "id": "img-19a202181b38"
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
+          "id": "img-6304b300742f"
         }
       ]
     },
     {
-      "id": "08c2f9b9dc92",
+      "id": "51b47492d46c",
       "type": "article",
       "subtype": "custom",
-      "title": "Israel Police arrest two suspects over violent threats against Yair Golan, MK Yonatan Shalev",
-      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919409",
-      "date": "2026-12-26T16:16:52+00:00",
-      "author": "BY JERUSALEM POST STAFF",
-      "summary": "Shalev was attacked on Friday in the West Bank settlement of Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"MK Yonatan Shalev attends a Foreign Affairs and Defense Committee meeting at the Knesset, the Israeli Parliament in Jerusalem, November 16, 2026. (photo credit:  Chaim Goldberg/Flash90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3476,w_5214/749004\" title=\"MK Yonatan Shalev attends a Foreign Affairs and Defense Committee meeting at the Knesset, the Israeli Parliament in Jerusalem, November 16, 2026. (photo credit:  Chaim Goldberg/Flash90)\" /><br />Shalev was attacked on Friday in the West Bank settlement of Azor by a right-wing activist who spat and kicked toward the MK's vehicle, attempted to open the doors, and shouted insults.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/crime-in-israel/article-919409\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749004",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749004",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749004",
+      "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919405",
+      "date": "2026-12-26T15:26:31+00:00",
+      "author": "BY YANIR YAGNA AND YOAV ETIEL AND BATYA GILADI",
+      "summary": "The incident came just days after a veteran Egged bus driver from the Druze community was pelted with stones by a group of teenagers in Haifa, sustaining a head injury that required hospitalization.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Egged bus (photo credit: MARC ISRAEL SELLEM)\" src=\"https://www.jpost.com/httphandlers/showimage.ashx?id=366688\" title=\"Egged bus (photo credit: MARC ISRAEL SELLEM)\" /><br />The incident came just days after a veteran Egged bus driver from the Druze community was pelted with stones by a group of teenagers in Haifa, sustaining a head injury that required hospitalization.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/crime-in-israel/article-919405\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
+      "smallThumbnail": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
+      "largeThumbnail": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
       "commentsEnabled": false,
       "categories": [
         "Israel & Middle East"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749004",
-          "id": "img-08c2f9b9dc92"
+          "url": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
+          "id": "img-51b47492d46c"
         }
       ]
     },
     {
-      "id": "874fc28a21ce",
+      "id": "02a271f980a4",
       "type": "article",
       "subtype": "custom",
-      "title": "Rebuilding Jewish life: B’nai B’rith president on repairing the fraying fabric of Diaspora Jewry",
-      "url": "https://www.jpost.com/diaspora/article-919313",
-      "date": "2026-12-26T18:19:42+00:00",
-      "author": "BY ALEX WINSTON",
-      "summary": "DIASPORA AFFAIRS: B’nai B’rith's Rob Spitzer speaks to the ‘Post’ about returning one of the world’s oldest Jewish organizations to its roots and repairing the social fabric of Diaspora Jewry.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"B’NAI B’RITH International President Robert Spitzer addresses the joint B’nai B’rith-Ben-Gurion University conference on the role of Jewish organizations in times of crisis, in Sde Boker on December 15. (photo credit: SHLOMI AMSALEM)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1313,w_1969/752263\" title=\"B’NAI B’RITH International President Robert Spitzer addresses the joint B’nai B’rith-Ben-Gurion University conference on the role of Jewish organizations in times of crisis, in Sde Boker on December 15. (photo credit: SHLOMI AMSALEM)\" /><br />DIASPORA AFFAIRS: B’nai B’rith's Rob Spitzer speaks to the ‘Post’ about returning one of the world’s oldest Jewish organizations to its roots and repairing the social fabric of Diaspora Jewry.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/diaspora/article-919313\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752263",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752263",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752263",
+      "title": "Joy in Receiving Scripture",
+      "url": "https://odb.org/2026/12/27/",
+      "date": "2026-12-27T00:00:00+00:00",
+      "author": "Dave Branon",
+      "summary": "The journey was treacherous, for it led the young African man through enemy-controlled lands to reach his destination—a missionary-run hospital. When he finally arrived, the staff assumed he’d come for medical help, but he was simply seeking a Bible. His brother had received an audio version of the",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Our Daily Bread</span>\n                </div>\n                <p>The journey was treacherous, for it led the young African man through enemy-controlled lands to reach his destination—a missionary-run hospital. When he finally arrived, the staff assumed he’d come for medical help, but he was simply seeking a Bible. His brother had received an audio version of the Scriptures months earlier, and it became so popular that more than a hundred people gathered three nights a week to listen to it.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://odb.org/2026/12/27/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
+      "smallThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
+      "largeThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
       "commentsEnabled": false,
       "categories": [
-        "Israel & Middle East"
+        "Devotional"
       ],
       "images": [
         {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752263",
-          "id": "img-874fc28a21ce"
+          "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
+          "id": "img-02a271f980a4"
         }
       ]
     },
@@ -237,30 +261,6 @@
         {
           "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
           "id": "img-2b0b6eb4b6e2"
-        }
-      ]
-    },
-    {
-      "id": "0c620d87cc0c",
-      "type": "article",
-      "subtype": "custom",
-      "title": "Immanuel—God with Us",
-      "url": "https://odb.org/2026/12/25/",
-      "date": "2026-12-25T00:00:00+00:00",
-      "author": "James Banks",
-      "summary": "Jan had been undergoing treatment for breast cancer. She had lost her hair due to chemotherapy, and even though she was very ill, she regularly attended the prayer meetings at our church. Jan spoke with our group briefly after we prayed for her one night.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Devotional | Our Daily Bread</span>\n                </div>\n                <p>Jan had been undergoing treatment for breast cancer. She had lost her hair due to chemotherapy, and even though she was very ill, she regularly attended the prayer meetings at our church. Jan spoke with our group briefly after we prayed for her one night.</p>\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://odb.org/2026/12/25/\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "smallThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "largeThumbnail": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-      "commentsEnabled": false,
-      "categories": [
-        "Devotional"
-      ],
-      "images": [
-        {
-          "url": "https://wadeac.github.io/truth-is-calling-feed/images/feed-fallback-devotional.jpg",
-          "id": "img-0c620d87cc0c"
         }
       ]
     },
@@ -357,6 +357,30 @@
         {
           "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/kevinhart.jpg",
           "id": "img-b64e34cb5eeb"
+        }
+      ]
+    },
+    {
+      "id": "92fe39566ac6",
+      "type": "article",
+      "subtype": "custom",
+      "title": "‘I Didn’t Realize It Was Satanic’—Brandon Lake Apologizes for Wearing Skull Coat to Chiefs Game",
+      "url": "https://churchleaders.com/news/2227160-brandon-lake-apologizes-wearing-skull-coat-chiefs-game-satanic.html",
+      "date": "2026-12-24T16:03:49+00:00",
+      "author": "Jesse T. Jackson",
+      "summary": "Brandon Lake told his social media followers, “Just to suggest that I am a Satanist cuz I wore jacket with a skull on it, it’s a little bit of stretch, but didn’t mean to offend anybody.”",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Leadership | Church Leaders</span>\n                </div>\n                <p><img alt=\"Brandon Lake\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"461\" src=\"https://cdn.churchleaders.com/wp-content/uploads/2026/12/brandonlake-skull.jpg\" width=\"691\" /></p>Brandon Lake told his social media followers, “Just to suggest that I am a Satanist cuz I wore jacket with a skull on it, it’s a little bit of stretch, but didn’t mean to offend anybody.”\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://churchleaders.com/news/2227160-brandon-lake-apologizes-wearing-skull-coat-chiefs-game-satanic.html\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/brandonlake-skull.jpg",
+      "smallThumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/brandonlake-skull.jpg",
+      "largeThumbnail": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/brandonlake-skull.jpg",
+      "commentsEnabled": false,
+      "categories": [
+        "Leadership"
+      ],
+      "images": [
+        {
+          "url": "https://cdn.churchleaders.com/wp-content/uploads/2026/12/brandonlake-skull.jpg",
+          "id": "img-92fe39566ac6"
         }
       ]
     },
@@ -553,50 +577,50 @@
       ]
     },
     {
-      "id": "f569b0d0269d",
+      "id": "51b785fad1b4",
       "type": "article",
       "subtype": "custom",
-      "title": "✝ Massacre of the Innocents \\u0026 the Prophecies Behind It #jesuschrist #reels #christianshorts #bible",
-      "url": "https://www.youtube.com/shorts/byoM10H2Vw4",
-      "date": "2026-12-26T18:36:06.430536+00:00",
+      "title": "✝ 8 Women Our Lord Healed—Do You Know Their Stories?",
+      "url": "https://www.youtube.com/shorts/7grj9lo_Ndk",
+      "date": "2026-12-27T00:18:01.988402+00:00",
       "author": "Truth Is Calling",
-      "summary": "Watch this YouTube Short from Truth Is Calling: Massacre of the Innocents \\u0026 the Prophecies Behind It #jesuschrist #reels #christianshorts #bible",
-      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>Massacre of the Innocents \\u0026 the Prophecies Behind It #jesuschrist #reels #christianshorts #bible</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/byoM10H2Vw4\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/byoM10H2Vw4\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
-      "thumbnail": "https://img.youtube.com/vi/byoM10H2Vw4/maxresdefault.jpg",
-      "smallThumbnail": "https://img.youtube.com/vi/byoM10H2Vw4/maxresdefault.jpg",
-      "largeThumbnail": "https://img.youtube.com/vi/byoM10H2Vw4/maxresdefault.jpg",
+      "summary": "Watch this YouTube Short from Truth Is Calling: 8 Women Our Lord Healed—Do You Know Their Stories?",
+      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>8 Women Our Lord Healed—Do You Know Their Stories?</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/7grj9lo_Ndk\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/7grj9lo_Ndk\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
+      "thumbnail": "https://img.youtube.com/vi/7grj9lo_Ndk/maxresdefault.jpg",
+      "smallThumbnail": "https://img.youtube.com/vi/7grj9lo_Ndk/maxresdefault.jpg",
+      "largeThumbnail": "https://img.youtube.com/vi/7grj9lo_Ndk/maxresdefault.jpg",
       "commentsEnabled": false,
       "categories": [
         "Your Shorts"
       ],
       "images": [
         {
-          "url": "https://img.youtube.com/vi/byoM10H2Vw4/maxresdefault.jpg",
-          "id": "img-f569b0d0269d"
+          "url": "https://img.youtube.com/vi/7grj9lo_Ndk/maxresdefault.jpg",
+          "id": "img-51b785fad1b4"
         }
       ]
     },
     {
-      "id": "36328448148d",
+      "id": "e022792bca9a",
       "type": "article",
       "subtype": "custom",
-      "title": "✝ Satanic Trends the Church Is Secretly Accepting",
-      "url": "https://www.youtube.com/shorts/jTI27IPaIOg",
-      "date": "2026-12-26T18:36:06.430556+00:00",
+      "title": "✝ Why Jesus Still Has Scars After the Resurrection | The Meaning of His Wounds",
+      "url": "https://www.youtube.com/shorts/2eu59jRm5po",
+      "date": "2026-12-27T00:18:01.988428+00:00",
       "author": "Truth Is Calling",
-      "summary": "Watch this YouTube Short from Truth Is Calling: Satanic Trends the Church Is Secretly Accepting",
-      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>Satanic Trends the Church Is Secretly Accepting</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/jTI27IPaIOg\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/jTI27IPaIOg\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
-      "thumbnail": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
-      "smallThumbnail": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
-      "largeThumbnail": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
+      "summary": "Watch this YouTube Short from Truth Is Calling: Why Jesus Still Has Scars After the Resurrection | The Meaning of His Wounds",
+      "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>Why Jesus Still Has Scars After the Resurrection | The Meaning of His Wounds</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/2eu59jRm5po\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/2eu59jRm5po\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
+      "thumbnail": "https://img.youtube.com/vi/2eu59jRm5po/maxresdefault.jpg",
+      "smallThumbnail": "https://img.youtube.com/vi/2eu59jRm5po/maxresdefault.jpg",
+      "largeThumbnail": "https://img.youtube.com/vi/2eu59jRm5po/maxresdefault.jpg",
       "commentsEnabled": false,
       "categories": [
         "Your Shorts"
       ],
       "images": [
         {
-          "url": "https://img.youtube.com/vi/jTI27IPaIOg/maxresdefault.jpg",
-          "id": "img-36328448148d"
+          "url": "https://img.youtube.com/vi/2eu59jRm5po/maxresdefault.jpg",
+          "id": "img-e022792bca9a"
         }
       ]
     }
