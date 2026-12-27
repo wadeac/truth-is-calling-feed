@@ -145,10 +145,58 @@
       ]
     },
     {
-      "id": "28aace84429c",
+      "id": "dc4d101438b0",
       "type": "article",
       "subtype": "custom",
-      "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+      "title": "Amir Yaron steps down as Bank of Israel governor, warns against political pressure on central bank",
+      "url": "https://www.jpost.com/israel-news/article-919494",
+      "date": "2026-12-27T13:18:54+00:00",
+      "author": "BY ARIEL FEIGLIN",
+      "summary": "Yaron will remain in office until March 2027 if necessary, warning of mounting war costs, political pressure, and the need to safeguard the central bank's independence.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Bank of Israel. (photo credit: YONATAN SINDEL/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/739504\" title=\"Bank of Israel. (photo credit: YONATAN SINDEL/FLASH90)\" /><br />Yaron will remain in office until March 2027 if necessary, warning of mounting war costs, political pressure, and the need to safeguard the central bank's independence.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/article-919494\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/739504",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/739504",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/739504",
+      "commentsEnabled": false,
+      "categories": [
+        "Israel & Middle East"
+      ],
+      "images": [
+        {
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/739504",
+          "id": "img-dc4d101438b0"
+        }
+      ]
+    },
+    {
+      "id": "5447358928b5",
+      "type": "article",
+      "subtype": "custom",
+      "title": "Eisenkot vows crackdown on violence as ministers blame Netanyahu, Ben-Gvir for Tel Aviv riots",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488",
+      "date": "2026-12-27T11:53:18+00:00",
+      "author": "BY ANNA BARSKY",
+      "summary": "Eisenkot called for a tough response to violence and incitement as cabinet ministers accused Netanyahu and Ben-Gvir of fueling the riots in Tel Aviv.",
+      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Prime Minister Gadi Eisenkot during the government meeting. (photo credit: CHAIM GOLDBERG/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_682,w_1024/752525\" title=\"Prime Minister Gadi Eisenkot during the government meeting. (photo credit: CHAIM GOLDBERG/FLASH90)\" /><br />Eisenkot called for a tough response to violence and incitement as cabinet ministers accused Netanyahu and Ben-Gvir of fueling the riots in Tel Aviv.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
+      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752525",
+      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752525",
+      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752525",
+      "commentsEnabled": false,
+      "categories": [
+        "Israel & Middle East"
+      ],
+      "images": [
+        {
+          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752525",
+          "id": "img-5447358928b5"
+        }
+      ]
+    },
+    {
+      "id": "5c1fb76c340a",
+      "type": "article",
+      "subtype": "custom",
+      "title": "IDF kills Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
       "url": "https://www.jpost.com/israel-news/defense-news/article-919420",
       "date": "2026-12-26T20:07:25+00:00",
       "author": "BY YONAH JEREMY BOB AND AMICHAI STEIN",
@@ -164,55 +212,7 @@
       "images": [
         {
           "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752435",
-          "id": "img-28aace84429c"
-        }
-      ]
-    },
-    {
-      "id": "6304b300742f",
-      "type": "article",
-      "subtype": "custom",
-      "title": "WATCH: Rioters breach police barricades in Tel Aviv, Jerusalem as protests against gov't grow",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389",
-      "date": "2026-12-26T06:25:46+00:00",
-      "author": "BY YANIR YAGNA AND AMIR BOHBOT AND WALLA",
-      "summary": "Eisenkot accuses critics of spreading lies to inflame the Israeli public • The police reported that so far 31 police officers have been injured and at least 29 rioters have been arrested.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"An Israeli police officer wearing protective gear stands guard during a right-wing demonstration against the newly formed government led by Prime Minister Gadi Eisenkot and its reliance on the support of Arab parties, on the Ayalon Highway in Tel Aviv, December 26, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/752431\" title=\"An Israeli police officer wearing protective gear stands guard during a right-wing demonstration against the newly formed government led by Prime Minister Gadi Eisenkot and its reliance on the support of Arab parties, on the Ayalon Highway in Tel Aviv, December 26, 2026. (photo credit: CHAIM GOLDBERG/FLASH90)\" /><br />Eisenkot accuses critics of spreading lies to inflame the Israeli public • The police reported that so far 31 police officers have been injured and at least 29 rioters have been arrested.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
-      "smallThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
-      "largeThumbnail": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
-      "commentsEnabled": false,
-      "categories": [
-        "Israel & Middle East"
-      ],
-      "images": [
-        {
-          "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752431",
-          "id": "img-6304b300742f"
-        }
-      ]
-    },
-    {
-      "id": "51b47492d46c",
-      "type": "article",
-      "subtype": "custom",
-      "title": "Bus services suspended in Modi'in Illit after Jewish yeshiva students attack Arab driver",
-      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919405",
-      "date": "2026-12-26T15:26:31+00:00",
-      "author": "BY YANIR YAGNA AND YOAV ETIEL AND BATYA GILADI",
-      "summary": "The incident came just days after a veteran Egged bus driver from the Druze community was pelted with stones by a group of teenagers in Haifa, sustaining a head injury that required hospitalization.",
-      "content": "\n            <div style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">📖 Israel &amp; Middle East | The Jerusalem Post</span>\n                </div>\n                <img align=\"right\" alt=\"Egged bus (photo credit: MARC ISRAEL SELLEM)\" src=\"https://www.jpost.com/httphandlers/showimage.ashx?id=366688\" title=\"Egged bus (photo credit: MARC ISRAEL SELLEM)\" /><br />The incident came just days after a veteran Egged bus driver from the Druze community was pelted with stones by a group of teenagers in Haifa, sustaining a head injury that required hospitalization.<br />\n                <div style=\"margin-top: 20px; padding-top: 12px; border-top: 1px solid #ddd; text-align: center;\">\n                    <a href=\"https://www.jpost.com/israel-news/crime-in-israel/article-919405\" style=\"color: #c9a84c; text-decoration: none; font-weight: bold;\">Read Full Article →</a>\n                </div>\n            </div>\n            ",
-      "thumbnail": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
-      "smallThumbnail": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
-      "largeThumbnail": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
-      "commentsEnabled": false,
-      "categories": [
-        "Israel & Middle East"
-      ],
-      "images": [
-        {
-          "url": "https://www.jpost.com/httphandlers/showimage.ashx?id=366688",
-          "id": "img-51b47492d46c"
+          "id": "img-5c1fb76c340a"
         }
       ]
     },
@@ -577,12 +577,12 @@
       ]
     },
     {
-      "id": "51b785fad1b4",
+      "id": "b55d9fe6bf09",
       "type": "article",
       "subtype": "custom",
       "title": "✝ 8 Women Our Lord Healed—Do You Know Their Stories?",
       "url": "https://www.youtube.com/shorts/7grj9lo_Ndk",
-      "date": "2026-12-27T00:18:01.988402+00:00",
+      "date": "2026-12-27T14:09:42.869336+00:00",
       "author": "Truth Is Calling",
       "summary": "Watch this YouTube Short from Truth Is Calling: 8 Women Our Lord Healed—Do You Know Their Stories?",
       "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>8 Women Our Lord Healed—Do You Know Their Stories?</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/7grj9lo_Ndk\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/7grj9lo_Ndk\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
@@ -596,17 +596,17 @@
       "images": [
         {
           "url": "https://img.youtube.com/vi/7grj9lo_Ndk/maxresdefault.jpg",
-          "id": "img-51b785fad1b4"
+          "id": "img-b55d9fe6bf09"
         }
       ]
     },
     {
-      "id": "e022792bca9a",
+      "id": "6d8bdddcad67",
       "type": "article",
       "subtype": "custom",
       "title": "✝ Why Jesus Still Has Scars After the Resurrection | The Meaning of His Wounds",
       "url": "https://www.youtube.com/shorts/2eu59jRm5po",
-      "date": "2026-12-27T00:18:01.988428+00:00",
+      "date": "2026-12-27T14:09:42.869357+00:00",
       "author": "Truth Is Calling",
       "summary": "Watch this YouTube Short from Truth Is Calling: Why Jesus Still Has Scars After the Resurrection | The Meaning of His Wounds",
       "content": "\n            <div style=\"text-align:center;\">\n                <div style=\"background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #c9a84c; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; text-align: center;\">\n                    <span style=\"font-size: 12px; text-transform: uppercase; letter-spacing: 1px;\">✝ TRUTH IS CALLING | YouTube Short</span>\n                </div>\n                <p><strong>Why Jesus Still Has Scars After the Resurrection | The Meaning of His Wounds</strong></p>\n                <p style=\"color: #666;\">From Truth Is Calling</p>\n                <iframe width=\"100%\" height=\"560\" \n                    src=\"https://www.youtube.com/embed/2eu59jRm5po\" \n                    frameborder=\"0\" allowfullscreen></iframe>\n                <p style=\"margin-top: 10px;\"><a href=\"https://www.youtube.com/shorts/2eu59jRm5po\" style=\"color: #c9a84c; font-weight: bold;\">Watch on YouTube →</a></p>\n            </div>\n            ",
@@ -620,7 +620,7 @@
       "images": [
         {
           "url": "https://img.youtube.com/vi/2eu59jRm5po/maxresdefault.jpg",
-          "id": "img-e022792bca9a"
+          "id": "img-6d8bdddcad67"
         }
       ]
     }
